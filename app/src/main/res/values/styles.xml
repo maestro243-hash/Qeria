@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.Qeria" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#101018</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_qeria</item>
+        <item name="postSplashScreenTheme">@style/Theme.Qeria.App</item>
+    </style>
+
+    <style name="Theme.Qeria.App" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#C66BFF</item>
+        <item name="android:navigationBarColor">#101018</item>
+        <item name="android:statusBarColor">#101018</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

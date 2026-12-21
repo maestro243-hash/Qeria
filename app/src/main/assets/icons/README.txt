@@ -1,0 +1,1 @@
+Déposer ici les icônes SVG/PNG utilisées par l'interface.\n

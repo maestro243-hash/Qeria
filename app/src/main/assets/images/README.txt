@@ -1,0 +1,1 @@
+Déposer ici le logo, les bannières et les images du projet.\n
