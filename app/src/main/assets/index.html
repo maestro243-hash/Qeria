@@ -1,33 +1,564 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="theme-color" content="#101018">
-  <title>Qeria</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090710">
+  <title>VodLuxe — TV, Films & Radio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--bg:#090710;--panel:#110e1b;--panel2:#171224;--line:rgba(255,255,255,.075);--text:#f7f2ff;--muted:#91889f;--pink:#ff5bcf;--purple:#a66aff;--glow:0 0 24px rgba(211,75,255,.23)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}button,input{font:inherit}button{cursor:pointer;color:inherit}.svg-defs{position:absolute;width:0;height:0;overflow:hidden}.ambient{position:fixed;border-radius:50%;filter:blur(110px);opacity:.12;pointer-events:none;z-index:0}.ambient-one{width:420px;height:420px;background:#a13cff;top:-180px;right:10%}.ambient-two{width:360px;height:360px;background:#ff3cbf;bottom:-220px;left:35%}.app-shell{position:relative;z-index:1;display:flex;min-height:100vh}.sidebar{width:245px;flex:0 0 245px;background:rgba(13,10,21,.88);border-right:1px solid var(--line);padding:28px 17px 20px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:white;padding:0 13px 43px}.brand-mark{width:39px;height:39px;display:grid;place-items:center;filter:drop-shadow(0 0 9px rgba(255,75,214,.65))}.brand-mark svg{width:100%;height:100%}.brand-word,.mobile-brand b{font:800 24px Outfit,sans-serif;letter-spacing:-1.2px}.brand-word span,.mobile-brand b span{background:linear-gradient(100deg,#ff73d8,#a77aff);-webkit-background-clip:text;background-clip:text;color:transparent}.side-label,.mini-overline{font-size:9px;letter-spacing:1.7px;color:#756c85;font-weight:800;padding:0 13px 12px}.main-nav,.category-nav{display:grid;gap:5px}.nav-item,.category-item{border:0;background:transparent;color:#92899e;border-radius:10px;display:flex;align-items:center;gap:13px;text-align:left;padding:12px 13px;font-size:12px;font-weight:600;transition:.25s;position:relative}.nav-item svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.nav-item:hover,.category-item:hover{background:rgba(255,255,255,.045);color:#fff}.nav-item.active{color:#fff;background:linear-gradient(100deg,rgba(174,91,255,.18),rgba(255,80,201,.07));box-shadow:inset 2px 0 #d56cff,0 5px 18px rgba(154,75,255,.07)}.nav-item.active svg{color:#ed82ff;filter:drop-shadow(0 0 5px #bc63ff)}.live-dot,.connection-pulse,.live-pill i{width:6px;height:6px;background:#ff5a9e;border-radius:50%;box-shadow:0 0 9px #ff5a9e}.live-dot{margin-left:auto}.category-label{margin-top:37px}.category-item{font-size:11px;padding:10px 13px}.category-item.selected{color:#e6caff;background:rgba(178,106,255,.1)}.cat-icon{color:#d27aff;font-size:16px;width:18px;text-align:center}.sidebar-bottom{margin-top:auto}.connection-card{display:flex;align-items:center;gap:10px;padding:13px 11px;margin:0 2px 15px;border:1px solid rgba(183,113,255,.15);border-radius:12px;background:linear-gradient(120deg,rgba(147,83,255,.1),rgba(255,78,195,.035))}.connection-pulse{background:#a5ffcf;box-shadow:0 0 9px #70ffbb}.connection-card b,.connection-card small{display:block}.connection-card b{font-size:10px}.connection-card small{font-size:9px;color:var(--muted);margin-top:4px}.settings-btn{width:100%}.main-content{min-width:0;flex:1}.topbar{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 42px;position:sticky;top:0;background:rgba(9,7,16,.78);backdrop-filter:blur(20px);z-index:10}.breadcrumb{font-size:11px;color:#80778d}.breadcrumb b{color:#eee8f7;font-weight:600}.crumb-slash{padding:0 10px;color:#51495c}.top-actions{display:flex;align-items:center;gap:13px}.search-box{width:255px;height:39px;border:1px solid var(--line);border-radius:9px;background:#100d18;display:flex;align-items:center;padding:0 10px;gap:8px}.search-box svg,.icon-button svg{width:16px;height:16px;fill:none;stroke:#94899f;stroke-width:1.8;stroke-linecap:round}.search-box input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:#fff;font-size:10px}.search-box input::placeholder{color:#71697c}.search-box kbd{font-size:8px;color:#72697f;border:1px solid #332b3f;border-radius:4px;padding:3px 5px}.icon-button,.avatar{width:37px;height:37px;border:1px solid var(--line);background:#130f1d;border-radius:10px;display:grid;place-items:center}.icon-button:hover{border-color:#a55bdf;box-shadow:var(--glow)}.avatar{border:1px solid rgba(255,101,215,.45);background:linear-gradient(135deg,#a74dff,#fa59b9);font-weight:800;font-size:12px;box-shadow:0 0 16px rgba(214,78,220,.2)}.mobile-brand{display:none}.content-area{max-width:1600px;margin:0 auto;padding:37px 42px 25px}.welcome-row{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:28px}.eyebrow{font-size:9px;letter-spacing:2px;color:#b99bc9;font-weight:800;display:flex;align-items:center;gap:9px}.eyebrow-line{width:22px;height:1px;background:linear-gradient(90deg,#ff6bd2,#a66aff);box-shadow:0 0 8px #d45dff}.welcome-row h1{font:700 clamp(27px,3vw,38px) Outfit,sans-serif;letter-spacing:-1.5px;margin:11px 0 5px}.gradient-text{background:linear-gradient(100deg,#ff7bdc,#b38aff 70%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 24px rgba(198,87,255,.14)}.subheading{color:#8f879b;font-size:11px;margin:0}.date-chip{display:flex;align-items:center;gap:8px;color:#9b91a8;font-size:8px;letter-spacing:1.2px;border:1px solid var(--line);border-radius:30px;padding:9px 13px;background:rgba(255,255,255,.02)}.date-orb{width:6px;height:6px;border-radius:50%;background:#ff64d4;box-shadow:0 0 10px #ff64d4}.featured-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(265px,.8fr);gap:22px}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.section-heading h2{font:600 17px Outfit,sans-serif;margin:8px 0 12px;letter-spacing:-.3px}.player-heading{margin-bottom:5px}.live-pill{display:inline-flex;align-items:center;gap:6px;color:#ff8ccf;font-size:8px;letter-spacing:1.1px;font-weight:800}.live-pill i{display:inline-block;width:5px;height:5px}.text-button,.more-button{display:flex;align-items:center;gap:7px;background:transparent;border:0;color:#a99bb7;font-size:9px}.text-button svg,.more-button svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.7}.text-button:hover,.more-button:hover{color:#ff8cdb}.player-frame{position:relative;background:#050409;border:1px solid rgba(190,109,255,.24);border-radius:14px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 14px 45px rgba(0,0,0,.35),0 0 26px rgba(161,75,255,.08)}.clappr-host{height:100%;width:100%;position:relative}.player-placeholder{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 45%,rgba(125,49,163,.18),transparent 55%),linear-gradient(135deg,#0d0914,#08060d);gap:8px}.placeholder-logo{width:52px;height:52px;filter:drop-shadow(0 0 12px rgba(255,83,212,.6));margin-bottom:6px}.placeholder-logo svg{width:100%;height:100%}.player-placeholder b{font:600 15px Outfit}.player-placeholder span{font-size:10px;color:#8d829a}.player-overlay-top{position:absolute;left:13px;right:13px;top:12px;display:flex;justify-content:space-between;pointer-events:none;z-index:3}.quality-badge,.player-status{font-size:7px;letter-spacing:1px;padding:5px 7px;border-radius:5px;background:rgba(8,6,14,.72);color:#f5d6ff;border:1px solid rgba(255,255,255,.1)}.player-status i{display:inline-block;width:5px;height:5px;background:#ff62b9;border-radius:50%;margin-right:5px;box-shadow:0 0 7px #ff62b9}.now-playing{display:flex;align-items:center;gap:12px;padding:14px 2px 0}.channel-ident{width:42px;height:42px;flex:0 0 42px;background:#1a1324;border:1px solid rgba(200,130,255,.17);border-radius:10px;display:grid;place-items:center;overflow:hidden}.channel-ident img{width:75%;height:75%;object-fit:contain}.logo-fallback{font:800 18px Outfit;color:#e79bff}.now-info{min-width:0;flex:1}.now-info small,.progress-label{display:block;color:#8b8197;font-size:7px;letter-spacing:1.1px;font-weight:700;margin-bottom:5px}.now-info b{display:block;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.now-info span{display:block;color:#8e8499;font-size:9px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.program-progress{width:24%;min-width:115px}.progress-label{display:flex;justify-content:space-between;font-size:6px}.progress-track{height:3px;background:#292032;border-radius:4px;overflow:hidden}.progress-track span{height:100%;width:0;display:block;background:linear-gradient(90deg,#a45aff,#ff5acb);box-shadow:0 0 8px #d35aff}.favorite-main{border:1px solid var(--line);background:#15101e;width:34px;height:34px;border-radius:9px;display:grid;place-items:center}.favorite-main svg{width:16px;height:16px;fill:none;stroke:#a99bb6;stroke-width:1.6}.favorite-main.is-favorite svg{fill:#ff65c9;stroke:#ff65c9;filter:drop-shadow(0 0 5px #ff65c9)}.guide-card{border:1px solid var(--line);border-radius:14px;background:linear-gradient(150deg,rgba(24,18,34,.95),rgba(14,11,21,.92));padding:17px;min-width:0}.guide-card .section-heading h2{margin-bottom:13px}.mini-overline{padding:0;font-size:8px}.guide-feature{display:grid;grid-template-columns:112px 1fr;gap:13px;align-items:center}.guide-art{height:145px;border-radius:9px;position:relative;overflow:hidden;background:linear-gradient(145deg,#30134b,#130d23 65%,#3a1238);padding:11px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 30px rgba(235,87,255,.13)}.guide-art:before,.guide-art:after{content:"";position:absolute;border:1px solid rgba(255,127,223,.22);border-radius:50%;width:150px;height:150px;right:-70px;top:-45px;box-shadow:0 0 25px rgba(219,87,255,.25)}.guide-art:after{width:95px;height:95px;right:-40px;top:-18px}.art-glow{position:absolute;width:65px;height:65px;background:#d64acb;filter:blur(42px);left:15px;bottom:20px}.art-tag,.art-caption{position:relative;z-index:1;font-size:6px;letter-spacing:1px;color:#f5c9f0}.art-title{position:relative;z-index:1;font:800 30px/.83 Outfit;letter-spacing:-2px;text-shadow:0 0 15px #ff5bd6}.art-title em{font-style:normal;color:#ff75d6}.art-caption{font-size:5px}.guide-meta{min-width:0}.guide-meta b,.guide-meta small{display:block}.guide-meta b{font:600 13px Outfit;margin:10px 0 6px}.guide-meta small{font-size:9px;line-height:1.6;color:#93899e}.tiny{font-size:7px}.up-next-title{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px;margin-top:16px;font-size:7px;letter-spacing:1.1px;font-weight:800;color:#b9a9c5}.up-next-title .muted{color:#655c70}.up-next-list{display:grid;gap:8px;margin-top:10px}.up-next-item{display:flex;align-items:center;gap:9px;border:0;background:transparent;text-align:left;padding:5px 2px;border-radius:7px;min-width:0}.up-next-item:hover{background:rgba(255,255,255,.035)}.up-next-logo{width:29px;height:29px;border-radius:7px;background:#20182c;display:grid;place-items:center;overflow:hidden;flex:0 0 29px;color:#e8a0ff;font-size:10px;font-weight:800}.up-next-logo img{width:75%;height:75%;object-fit:contain}.up-next-copy{min-width:0;flex:1}.up-next-copy b,.up-next-copy small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.up-next-copy b{font-size:9px}.up-next-copy small{font-size:7px;color:#887e94;margin-top:3px}.empty-mini{color:#7e7489;font-size:9px;padding:7px 2px}.channels-section{margin-top:40px}.channels-heading h2{font-size:19px;margin:7px 0 0}.count-badge{font:600 9px Inter;color:#d4a2ff;background:rgba(176,105,255,.13);border:1px solid rgba(181,112,255,.16);border-radius:6px;padding:4px 6px;vertical-align:middle;margin-left:5px}.filter-actions{display:flex;align-items:center;gap:6px}.filter-chip,.sort-button{background:transparent;border:1px solid var(--line);border-radius:7px;color:#8e8499;padding:7px 10px;font-size:8px;display:flex;align-items:center;gap:5px}.filter-chip.active{color:#f3c5ff;background:rgba(176,97,255,.13);border-color:rgba(181,112,255,.25)}.filter-chip svg,.sort-button svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.8}.sort-button{margin-left:5px}.channel-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:18px}.channel-card{min-width:0;background:linear-gradient(145deg,#171221,#100d18);border:1px solid var(--line);border-radius:11px;padding:12px;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s;animation:cardIn .4s both}.channel-card:hover{transform:translateY(-4px);border-color:rgba(205,113,255,.4);box-shadow:0 10px 26px rgba(0,0,0,.25),0 0 18px rgba(173,78,255,.09)}@keyframes cardIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}.channel-card-top{display:flex;align-items:center;justify-content:space-between}.channel-logo{height:56px;width:56px;display:grid;place-items:center;background:radial-gradient(circle,rgba(169,104,255,.12),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.05);border-radius:10px;overflow:hidden}.channel-logo img{width:75%;height:75%;object-fit:contain}.channel-logo .logo-fallback{font-size:20px}.card-live{font-size:6px;color:#ff7dc7;letter-spacing:.8px}.card-live:before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#ff5c9f;margin:0 4px 1px 0;box-shadow:0 0 5px #ff5c9f}.card-fav{background:none;border:0;color:#62596c;padding:2px}.card-fav svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7}.card-fav.is-favorite{color:#ff65c9}.card-fav.is-favorite svg{fill:#ff65c9}.channel-card h3{font:600 11px Outfit;margin:12px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.channel-card p{font-size:8px;color:#82788e;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:13px;padding-top:9px;border-top:1px solid rgba(255,255,255,.05)}.card-category{font-size:7px;color:#b794d2;background:rgba(174,111,255,.09);padding:4px 6px;border-radius:4px}.play-card{width:23px;height:23px;border:1px solid rgba(216,108,255,.24);background:rgba(180,89,255,.1);border-radius:7px;display:grid;place-items:center;color:#edb5ff}.play-card svg{width:11px;height:11px;fill:currentColor;stroke:currentColor}.loading-card{grid-column:1/-1;min-height:160px;border:1px dashed rgba(192,121,255,.2);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#d9c8e9}.loading-card b{font:600 12px Outfit}.loading-card small{font-size:9px;color:#81768d}.loader{width:22px;height:22px;border:2px solid #33213f;border-top-color:#e45bd4;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.empty-state{grid-column:1/-1;text-align:center;padding:45px 10px;color:#8c8297;font-size:11px}.load-more-wrap{text-align:center;margin-top:19px}.outline-button,.primary-button{border:1px solid rgba(192,115,255,.3);background:rgba(169,91,255,.08);color:#e8c9ff;border-radius:8px;padding:10px 14px;font-size:9px;font-weight:700;display:inline-flex;align-items:center;gap:8px}.outline-button:hover{background:rgba(169,91,255,.17);box-shadow:var(--glow)}.outline-button svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.7}.primary-button{background:linear-gradient(100deg,#a34ff0,#ed52bd);border:0;color:#fff;box-shadow:0 5px 17px rgba(207,73,205,.22)}.footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:42px;padding-top:17px;color:#655d70;font-size:8px}.footer b{color:#a89ab6;font-weight:600}.modal-backdrop{position:fixed;inset:0;z-index:30;background:rgba(3,2,7,.75);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:20px}.modal-backdrop.open{display:flex}.settings-modal{width:min(480px,100%);background:#151020;border:1px solid rgba(194,112,255,.25);border-radius:16px;padding:27px;box-shadow:0 20px 80px rgba(0,0,0,.55);position:relative;animation:modalIn .25s both}@keyframes modalIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}.settings-modal h2{font:700 23px Outfit;margin:8px 0}.settings-modal p{font-size:10px;color:#958aa1;line-height:1.6}.modal-close{position:absolute;right:17px;top:12px;background:none;border:0;color:#a89bb4;font-size:25px}.field-label{display:block;color:#bba9ca;font-size:8px;letter-spacing:1px;font-weight:800;margin:22px 0 8px}.url-input{width:100%;height:42px;background:#0d0a14;border:1px solid #352643;border-radius:8px;color:#e9dff2;padding:0 11px;font-size:10px;outline:none}.url-input:focus{border-color:#c66aff;box-shadow:0 0 0 3px rgba(186,98,255,.1)}.modal-buttons{display:flex;justify-content:space-between;gap:10px;margin-top:14px}.modal-note{font-size:8px!important;margin-top:18px}.source-status{font-size:8px;color:#8cdda9;padding-top:12px;border-top:1px solid var(--line)}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:#21152d;border:1px solid rgba(220,121,255,.3);border-radius:9px;padding:11px 16px;color:#f5dfff;font-size:10px;z-index:50;opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--glow)}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1200px){.channel-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.content-area{padding-left:28px;padding-right:28px}.topbar{padding:0 28px}}
+@media(max-width:980px){.sidebar{width:205px;flex-basis:205px}.featured-grid{grid-template-columns:1fr}.guide-card{display:none}.channel-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.sidebar{display:none}.topbar{height:65px;padding:0 16px}.mobile-brand{display:flex;align-items:center;gap:7px}.mobile-brand b{font-size:20px}.brand-mark.small{width:29px;height:29px}.breadcrumb{display:none}.search-box{width:min(42vw,190px);height:35px}.search-box kbd{display:none}.top-actions{gap:7px}.icon-button,.avatar{width:34px;height:34px}.content-area{padding:26px 16px 20px}.welcome-row{align-items:flex-start}.welcome-row h1{font-size:29px}.subheading{max-width:260px;line-height:1.5}.date-chip{display:none}.channel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.channel-card{padding:10px}.channel-logo{height:48px;width:48px}.channels-section{margin-top:31px}.channels-heading{align-items:flex-start;flex-direction:column}.filter-actions{width:100%;overflow:auto}.filter-chip,.sort-button{white-space:nowrap}.now-playing{gap:8px}.program-progress{display:none}.now-info b{font-size:10px}.player-frame{border-radius:10px}.player-heading h2{font-size:15px}.footer{gap:10px;line-height:1.5}.footer span:last-child{text-align:right}}
+@media(max-width:390px){.search-box{width:135px}.search-box input{font-size:9px}.welcome-row h1{font-size:25px}.channel-grid{gap:7px}.channel-card h3{font-size:10px}}
+
+  
+.ai-guide-panel{margin-top:17px;padding-top:14px;border-top:1px solid rgba(255,255,255,.07)}
+.ai-guide-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ai-guide-heading>span{font-size:7px;letter-spacing:1.2px;font-weight:800;color:#d99bff}
+.ai-guide-heading .outline-button{padding:7px 9px;font-size:8px;white-space:nowrap}
+.ai-guide-status{font-size:9px;line-height:1.6;color:#91869d;margin-top:10px}
+.ai-guide-programs{display:grid;gap:7px;margin-top:10px}
+.ai-program{padding:9px 10px;border:1px solid rgba(190,109,255,.13);border-radius:8px;background:rgba(255,255,255,.025)}
+.ai-program.current{border-color:rgba(255,95,204,.35);background:rgba(255,83,190,.055)}
+.ai-program-top{display:flex;justify-content:space-between;gap:8px;color:#bd9acb;font-size:7px;letter-spacing:.5px}
+.ai-program b{display:block;font-size:9px;color:#f2eafa;margin-top:5px}
+.ai-program p{font-size:8px;line-height:1.5;color:#92879e;margin:5px 0 0}
+.ai-guide-sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.ai-guide-sources a{font-size:7px;color:#d69aff;text-decoration:none;border:1px solid rgba(190,109,255,.2);border-radius:20px;padding:4px 7px}
+.ai-guide-sources a:hover{border-color:#dc8bff}
+.ai-guide-status.error{color:#ff9bbd}
+
+
+/* Extensions Films & Radio — conserve le thème VodLuxe existant */
+.feature-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:5px 0 14px}.feature-toolbar p{font-size:9px;color:#93899e;margin:0}.feature-card{min-width:0;background:linear-gradient(145deg,#171221,#100d18);border:1px solid var(--line);border-radius:11px;padding:11px;transition:.25s}.feature-card:hover{transform:translateY(-3px);border-color:rgba(205,113,255,.4);box-shadow:0 10px 26px rgba(0,0,0,.25)}.feature-poster{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:8px;background:#21172b}.feature-logo{width:58px;height:58px;object-fit:contain;border-radius:9px;background:#21172b;padding:5px}.feature-card h3{font:600 11px Outfit;margin:10px 0 5px}.feature-card p{font-size:8px;color:#92879e;line-height:1.55;margin:5px 0}.feature-meta{font-size:7px;color:#c69cdd}.feature-actions{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}.feature-actions button,.feature-actions a{font-size:8px;text-decoration:none}.feature-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:14px}.feature-hidden{display:none!important}.feature-loading{grid-column:1/-1;text-align:center;padding:35px;color:#9d8eaa;font-size:10px}.ai-description{border-top:1px solid rgba(255,255,255,.06);padding-top:7px;margin-top:7px!important}.settings-modal{max-height:90vh;overflow:auto}
+@media(max-width:1200px){.feature-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
+
+
+/* Navigation horizontale responsive */
+.mobile-nav{display:none;position:sticky;top:0;z-index:40;align-items:center;gap:7px;padding:9px 12px;background:rgba(13,10,21,.94);border-bottom:1px solid rgba(190,120,255,.16);backdrop-filter:blur(18px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.mobile-nav::-webkit-scrollbar{display:none}
+.mobile-nav-item{flex:0 0 auto;display:flex;align-items:center;gap:6px;border:1px solid rgba(190,120,255,.14);border-radius:22px;padding:9px 13px;background:rgba(255,255,255,.035);color:#aaa0b6;font:600 11px Inter,sans-serif;white-space:nowrap}
+.mobile-nav-item span{font-size:14px;color:#d58aff}
+.mobile-nav-item.active{color:#fff;border-color:rgba(213,108,255,.55);background:linear-gradient(100deg,rgba(174,91,255,.24),rgba(255,80,201,.12));box-shadow:0 0 15px rgba(174,91,255,.12)}
+@media(max-width:700px){.mobile-nav{display:flex}.content-area{padding-top:20px}}
+@media(min-width:701px){.mobile-nav{display:none}}
+
+/* VodLuxe immersive media bottom sheet */
+.vl-sheet-backdrop{position:fixed;inset:0;background:rgba(3,2,8,.72);backdrop-filter:blur(8px);z-index:80;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s ease}
+.vl-sheet-backdrop.open{opacity:1;visibility:visible}
+.vl-sheet{position:fixed;z-index:81;left:0;right:0;top:3vh;height:97vh;background:linear-gradient(160deg,#171020 0%,#0c0913 65%);border:1px solid rgba(205,121,255,.25);border-bottom:0;border-radius:22px 22px 0 0;box-shadow:0 -20px 80px rgba(0,0,0,.6),0 0 40px rgba(165,83,255,.12);transform:translateY(110%);transition:transform .8s cubic-bezier(.2,.78,.18,1);display:flex;flex-direction:column;overflow:hidden}
+.vl-sheet.open{transform:translateY(0)}
+.vl-sheet[aria-hidden="true"]{pointer-events:none}
+.film-feature-card{cursor:pointer}
+.film-feature-card:focus-visible{outline:2px solid #d66cff;outline-offset:3px}
+.vl-sheet-head{height:54px;flex:0 0 54px;display:flex;align-items:center;gap:12px;padding:0 18px;border-bottom:1px solid var(--line)}.vl-sheet-grip{width:38px;height:4px;border-radius:9px;background:#796987;position:absolute;top:8px;left:50%;transform:translateX(-50%)}.vl-sheet-title{font:700 14px Outfit;min-width:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vl-sheet-kind{font-size:8px;letter-spacing:1px;color:#d9a8ff;border:1px solid rgba(198,116,255,.2);padding:5px 8px;border-radius:20px}.vl-sheet-close{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#21172d;font-size:20px;color:#e9d9f5}
+.vl-player-wrap{flex:0 0 auto;position:relative;background:#030207;border-bottom:1px solid rgba(255,255,255,.08);width:100%;aspect-ratio:16/9;max-height:42vh;min-height:170px;overflow:hidden}.vl-player-mount{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center}.vl-player-mount>div,.vl-player-mount .clappr,.vl-player-mount .player,.vl-player-mount .video-js{width:100%!important;height:100%!important}.vl-radio-player{width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:18px;padding:16px;background:radial-gradient(circle at 50% 45%,rgba(173,76,255,.23),transparent 52%),linear-gradient(130deg,#0b0712,#1a1027)}.vl-radio-player img{width:76px;height:76px;object-fit:contain;border-radius:16px;background:#21172c;padding:8px}.vl-radio-disc{width:64px;height:64px;border:1px solid rgba(255,125,222,.55);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 9px rgba(207,89,255,.07),0 0 35px rgba(207,89,255,.18);animation:vlPulse 2.8s ease-in-out infinite}.vl-radio-disc:after{content:"♫";font-size:28px;color:#ff8ad9}.vl-radio-actions{display:flex;flex-direction:column;gap:10px;min-width:100px}.vl-radio-actions button{border:1px solid rgba(218,126,255,.35);border-radius:8px;background:#281737;color:#fff;padding:8px 10px;font-size:10px}.vl-radio-actions input{width:100%;accent-color:#d66cff}.vl-sheet-scroll .vl-playlist-item{min-height:58px}.vl-player-mount .video-js{width:100%;height:100%}.vl-player-watermark{position:absolute;right:14px;top:12px;z-index:12;font:800 12px Outfit;letter-spacing:2px;color:rgba(255,255,255,.78);text-shadow:0 1px 8px #000;pointer-events:none}.vl-radio-visual{height:100%;display:flex;align-items:center;justify-content:center;gap:18px;background:radial-gradient(circle at 50% 45%,rgba(173,76,255,.23),transparent 52%),linear-gradient(130deg,#0b0712,#1a1027)}.vl-radio-visual img{width:86px;height:86px;object-fit:contain;border-radius:18px;background:#21172c;padding:10px;box-shadow:0 0 35px rgba(205,89,255,.2)}.vl-radio-disc{width:76px;height:76px;border:1px solid rgba(255,125,222,.55);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 9px rgba(207,89,255,.07),0 0 35px rgba(207,89,255,.18);animation:vlPulse 2.8s ease-in-out infinite}.vl-radio-disc:after{content:'♫';font-size:32px;color:#ff8ad9}@keyframes vlPulse{50%{transform:scale(1.07);box-shadow:0 0 0 15px rgba(207,89,255,.035),0 0 45px rgba(207,89,255,.3)}}
+.vl-sheet-scroll{overflow:auto;overscroll-behavior:contain;flex:1 1 auto;min-height:0;padding:18px max(16px,calc((100% - 1100px)/2)) 45px;scrollbar-width:thin;scrollbar-color:#68457b transparent}.vl-meta-row{display:flex;align-items:flex-start;gap:15px;margin-bottom:17px}.vl-poster{width:86px;flex:0 0 86px;border-radius:10px;box-shadow:0 8px 25px #0008}.vl-info{min-width:0;flex:1}.vl-info h2{font:700 21px Outfit;margin:2px 0 7px}.vl-muted{font-size:10px;color:#a79aaf;line-height:1.6}.vl-vote{display:flex;align-items:center;gap:12px;margin:14px 0}.vl-vote-ring{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#ff65cc var(--score),#35243f 0);position:relative;flex:0 0 58px}.vl-vote-ring:before{content:'';position:absolute;inset:5px;background:#130d1c;border-radius:50%}.vl-vote-ring b{position:relative;font:700 14px Outfit}.vl-block-title{font:700 13px Outfit;margin:20px 0 10px}.vl-synopsis{font-size:11px;line-height:1.75;color:#c2b7cc}.vl-cast,.vl-related{display:flex;gap:11px;overflow-x:auto;padding:3px 0 12px;scrollbar-width:thin}.vl-person,.vl-related-card{border:1px solid var(--line);background:#171121;border-radius:10px;flex:0 0 105px;overflow:hidden;text-align:left;padding:0;color:inherit}.vl-person img{width:100%;height:112px;object-fit:cover;background:#251831}.vl-person b,.vl-related-card b{display:block;font-size:9px;padding:7px 7px 2px}.vl-person small,.vl-related-card small{display:block;color:#8f829c;font-size:8px;padding:0 7px 8px}.vl-related-card{flex-basis:115px}.vl-related-card img{width:100%;height:145px;object-fit:cover;background:#251831}.vl-section-note{font-size:9px;color:#8d8298}.vl-actor-profile{display:flex;gap:14px;align-items:flex-start}.vl-actor-profile img{width:105px;border-radius:10px}.vl-actor-profile h3{font:700 17px Outfit;margin:0 0 7px}.vl-back{border:1px solid var(--line);background:#21172d;color:#e9caff;padding:8px 11px;border-radius:8px;font-size:9px;margin-bottom:14px}.vl-playlist{display:grid;gap:7px}.vl-playlist-item{display:flex;align-items:center;gap:11px;width:100%;text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:10px;padding:8px}.vl-playlist-item img{width:42px;height:42px;object-fit:contain;border-radius:8px;background:#21172d}.vl-playlist-item b{display:block;font-size:10px}.vl-playlist-item small{display:block;font-size:8px;color:#94879f;margin-top:4px}.vl-empty{padding:20px;color:#94879f;font-size:10px;text-align:center}
+@media(max-width:700px){.vl-sheet{top:3vh;height:97vh;border-radius:18px 18px 0 0}.vl-player-wrap{max-height:31vh;min-height:160px}.vl-sheet-scroll{padding:14px 13px 38px}.vl-info h2{font-size:17px}.vl-sheet-head{padding:0 13px}.vl-sheet-kind{display:none}}
+
+
+/* VodLuxe discovery + AI channel intelligence */
+.now-playing{position:sticky;top:88px;z-index:5;margin-top:8px;padding:10px 12px;background:rgba(18,12,29,.96);border:1px solid rgba(194,112,255,.24);border-radius:12px;backdrop-filter:blur(18px);box-shadow:0 8px 25px #0005;min-height:68px}
+.now-info .channel-subline{font-size:8px;color:#b58acb;margin-top:3px}.now-info .program-line{font-size:9px;color:#ffb3e5;margin-top:5px}
+.home-discovery{margin-top:34px}.home-rail{margin:0 0 27px}.home-rail-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.home-rail-head h2{font:600 17px Outfit;margin:0 0 5px}.home-rail-comment{font-size:9px;color:#9588a3;line-height:1.5;margin:5px 0 12px;min-height:14px}.home-rail-track{display:flex;gap:12px;overflow-x:auto;padding:3px 2px 13px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#76518b transparent}.home-rail-card{flex:0 0 145px;scroll-snap-align:start;background:linear-gradient(145deg,#1b1427,#100c18);border:1px solid var(--line);border-radius:11px;padding:8px;text-align:left;min-width:0;transition:.2s}.home-rail-card:hover{transform:translateY(-3px);border-color:#bd72ed;box-shadow:0 8px 22px #0005}.home-rail-card img{width:100%;height:190px;object-fit:cover;border-radius:7px;background:#21172b}.home-rail-card .rail-logo{height:76px;object-fit:contain;padding:12px}.home-rail-card b{display:block;font-size:10px;margin:8px 1px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.home-rail-card small{display:block;color:#a28eaf;font-size:8px;line-height:1.4;min-height:22px}.home-rail-card p{font-size:8px;line-height:1.45;color:#c3b1cf;margin:7px 1px 2px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.rail-placeholder{height:190px;display:grid;place-items:center;background:#1b1425;border-radius:7px;color:#a68bb8;font-size:25px}.rail-placeholder.rail-logo{height:76px}.ai-scan-state{font-size:8px;color:#bd8ce1;margin-left:auto}
+@media(max-width:700px){.now-playing{top:70px;padding:9px;gap:8px}.home-rail-card{flex-basis:126px}.home-rail-card img{height:165px}.home-rail-head h2{font-size:15px}}
+</style>
+  <link href="https://vjs.zencdn.net/8.23.4/video-js.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/video.js@8.23.4/dist/video.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/videojs-youtube@3.0.1/dist/Youtube.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@clappr/player@latest/dist/clappr.min.js"></script>
 </head>
 <body>
-  <main class="shell">
-    <header class="topbar">
-      <div class="brand-mark">Q</div>
-      <div><strong>Qeria</strong><small>Hybrid Android Starter</small></div>
-      <span class="status">READY</span>
-    </header>
-    <section class="hero">
-      <span class="eyebrow">WELCOME</span>
-      <h1>Votre espace<br><em>numérique.</em></h1>
-      <p>Une base hybride Android propulsée par HTML, CSS et JavaScript.</p>
-      <button id="demoButton">Tester JavaScript</button>
-      <p id="message" class="message">Application initialisée.</p>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="VodLuxe accueil">
+        <span class="brand-mark animate__animated animate__pulse animate__infinite animate__slow"><svg viewBox="0 0 64 64" role="img" aria-label="V"><defs><linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5bd6"/><stop offset="1" stop-color="#9b5cff"/></linearGradient></defs><path d="M9 13h12l11 27 11-27h12L36 53H28L9 13Z" fill="none" stroke="url(#vg)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
+        <span class="brand-word">Vod<span>Luxe</span></span>
+      </a>
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav class="main-nav">
+        <button class="nav-item active" data-view="home"><svg><use href="#i-home"/></svg><span>Accueil</span></button>
+        <button class="nav-item" data-view="live"><svg><use href="#i-live"/></svg><span>En direct</span><i class="live-dot"></i></button>
+        <button class="nav-item" data-view="guide"><svg><use href="#i-calendar"/></svg><span>Guide TV</span></button>
+         <button class="nav-item" data-view="films"><svg><use href="#i-live"/></svg><span>Films</span></button>
+         <button class="nav-item" data-view="radio"><svg><use href="#i-live"/></svg><span>Radios France</span></button>
+        <button class="nav-item" data-view="favorites"><svg><use href="#i-heart"/></svg><span>Favoris</span></button>
+      </nav>
+      <div class="side-label category-label">CATÉGORIES</div>
+      <nav class="category-nav" id="categoryNav">
+        <button class="category-item selected" data-category="all"><span class="cat-icon">✦</span> Toutes les chaînes</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="connection-card"><span class="connection-pulse"></span><div><b>VodLuxe connecté</b><small>Votre expérience TV</small></div></div>
+        <button class="nav-item settings-btn" id="settingsButton"><svg><use href="#i-settings"/></svg><span>Paramètres</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark small"><svg viewBox="0 0 64 64"><path d="M9 13h12l11 27 11-27h12L36 53H28L9 13Z" fill="none" stroke="#ff62d5" stroke-width="5" stroke-linejoin="round"/></svg></span><b>Vod<span>Luxe</span></b></div>
+        <div class="breadcrumb"><span>Découvrir</span><span class="crumb-slash">/</span><b id="pageTitle">Accueil</b></div>
+        <div class="top-actions">
+          <label class="search-box"><svg><use href="#i-search"/></svg><input id="searchInput" type="search" placeholder="Rechercher une chaîne..."><kbd>⌘ K</kbd></label>
+          <button class="icon-button" id="refreshButton" title="Actualiser la playlist"><svg><use href="#i-refresh"/></svg></button>
+          <button class="avatar" title="Profil">V</button>
+        </div>
+      </header>
+
+      <!-- Navigation horizontale mobile : la sidebar est masquée sur petits écrans -->
+      <nav class="mobile-nav" aria-label="Navigation principale mobile">
+        <button class="mobile-nav-item active" data-view="home" type="button"><span>⌂</span>Accueil</button>
+        <button class="mobile-nav-item" data-view="live" type="button"><span>◉</span>En direct</button>
+        <button class="mobile-nav-item" data-view="guide" type="button"><span>▦</span>Guide TV</button>
+        <button class="mobile-nav-item" data-view="films" type="button"><span>▣</span>Films</button>
+        <button class="mobile-nav-item" data-view="radio" type="button"><span>♫</span>Radios</button>
+        <button class="mobile-nav-item" data-view="favorites" type="button"><span>♡</span>Favoris</button>
+      </nav>
+
+      <section class="content-area">
+        <div class="welcome-row" data-aos="fade-up">
+          <div><div class="eyebrow animate__animated animate__fadeInDown"><span class="eyebrow-line"></span> VOTRE TÉLÉVISION, EN VERSION LUXE</div><h1>Le meilleur du <span class="gradient-text">direct.</span></h1><p class="subheading">Vos chaînes préférées réunies dans une expérience élégante.</p></div>
+          <div class="date-chip"><span class="date-orb"></span><span id="todayLabel">EN DIRECT • VODLUXE</span></div>
+        </div>
+
+        <section class="featured-grid" id="featuredGrid" data-aos="fade-up" data-aos-delay="80">
+          <div class="player-column">
+            <div class="section-heading player-heading"><div><span class="live-pill"><i></i> EN DIRECT</span><h2 id="currentChannelTitle">Sélectionnez une chaîne</h2></div><button class="text-button" id="fullscreenButton">Plein écran <svg><use href="#i-expand"/></svg></button></div>
+            <div class="player-frame">
+              <div id="player" class="clappr-host"><div class="player-placeholder"><div class="placeholder-logo"><svg viewBox="0 0 64 64"><path d="M9 13h12l11 27 11-27h12L36 53H28L9 13Z" fill="none" stroke="url(#placeholderGradient)" stroke-width="5" stroke-linejoin="round"/><defs><linearGradient id="placeholderGradient"><stop stop-color="#ff61d4"/><stop offset="1" stop-color="#965cff"/></linearGradient></defs></svg></div><b>Votre soirée commence ici</b><span>Choisissez une chaîne pour lancer la lecture</span></div></div>
+              <div class="player-overlay-top"><span class="quality-badge">LIVE</span><span class="player-status"><i></i> VODLUXE PLAYER</span></div>
+            </div>
+            <div class="now-playing">
+              <div class="channel-ident" id="currentChannelLogo"><span class="logo-fallback">V</span></div>
+              <div class="now-info"><small id="nowChannelName">SÉLECTIONNEZ UNE CHAÎNE</small><b id="nowProgram">Programme en attente</b><span class="channel-subline" id="nowChannelCategory">Catégorie —</span><span class="program-line" id="nextProgram">Le programme actuel sera affiché ici</span></div>
+              <div class="program-progress"><div class="progress-label"><span>PROGRAMME EN COURS</span><span id="progressPercent">—</span></div><div class="progress-track"><span id="progressBar"></span></div></div>
+              <button class="favorite-main" id="favoriteCurrent" title="Ajouter aux favoris"><svg><use href="#i-heart"/></svg></button>
+            </div>
+          </div>
+
+          <aside class="guide-card">
+            <div class="section-heading"><div><span class="mini-overline">VOTRE PROGRAMME</span><h2>À suivre</h2></div><button class="more-button" id="openGuide">Tout voir <svg><use href="#i-arrow"/></svg></button></div>
+            <div class="guide-feature">
+              <div class="guide-art"><div class="art-glow"></div><span class="art-tag">SÉLECTION VODLUXE</span><div class="art-title">LIVE<br><em>NOW</em></div><span class="art-caption">LE DIRECT EN UN INSTANT</span></div>
+              <div class="guide-meta"><span class="live-pill tiny"><i></i> MAINTENANT</span><b id="guideFeatureTitle">Votre télévision</b><small id="guideFeatureDescription">Sélectionnez une chaîne pour découvrir son programme.</small></div>
+            </div>
+            <div class="ai-guide-panel">
+              <div class="ai-guide-heading"><span>✦ GUIDE TV PAR IA</span><button class="outline-button" id="analyzeGuideButton" type="button">Analyser la chaîne</button></div>
+              <div id="aiGuideStatus" class="ai-guide-status">Sélectionnez une chaîne, puis lancez la recherche intelligente.</div>
+              <div id="aiGuidePrograms" class="ai-guide-programs"></div>
+              <div id="aiGuideSources" class="ai-guide-sources"></div>
+            </div>
+            <div class="up-next-title"><span>CHAÎNES À DÉCOUVRIR</span><span class="muted">SÉLECTION</span></div>
+            <div id="upNextList" class="up-next-list"><div class="empty-mini">Chargez une playlist pour afficher les chaînes.</div></div>
+          </aside>
+        </section>
+
+        <section class="channels-section" id="channelsSection" data-aos="fade-up" data-aos-delay="120">
+          <div class="section-heading channels-heading"><div><span class="mini-overline">EXPLOREZ VOTRE UNIVERS</span><h2 id="channelsTitle">Chaînes populaires <span class="count-badge" id="channelCount">0</span></h2></div><div class="filter-actions"><button class="filter-chip active" data-filter="all">Tout</button><button class="filter-chip" data-filter="favorites">Favoris <svg><use href="#i-heart"/></svg></button><button class="sort-button" id="sortButton">A–Z <svg><use href="#i-chevron"/></svg></button></div></div>
+          <div id="channelGrid" class="channel-grid"><div class="loading-card"><span class="loader"></span><b>Préparation de votre espace TV</b><small>Chargement de la playlist France…</small></div></div>
+          <div class="load-more-wrap"><button class="outline-button" id="loadMoreButton" hidden>Afficher plus de chaînes <svg><use href="#i-chevron"/></svg></button></div>
+        </section>
+
+        <section id="homeDiscovery" class="home-discovery">
+          <div class="home-rail" id="rail-popular-movies"><div class="home-rail-head"><h2>Films populaires</h2><span class="ai-scan-state">TMDB + Gemini</span></div><p class="home-rail-comment" id="comment-popular-movies">Sélection des films les plus suivis.</p><div class="home-rail-track" id="track-popular-movies"><div class="feature-loading">Chargement…</div></div></div>
+          <div class="home-rail" id="rail-new-movies"><div class="home-rail-head"><h2>Nouveautés cinéma</h2><span class="ai-scan-state">TMDB + Gemini</span></div><p class="home-rail-comment" id="comment-new-movies">Les sorties récentes à découvrir.</p><div class="home-rail-track" id="track-new-movies"><div class="feature-loading">Chargement…</div></div></div>
+          <div class="home-rail" id="rail-popular-series"><div class="home-rail-head"><h2>Séries populaires</h2><span class="ai-scan-state">TMDB + Gemini</span></div><p class="home-rail-comment" id="comment-popular-series">Les séries qui attirent l'attention.</p><div class="home-rail-track" id="track-popular-series"><div class="feature-loading">Chargement…</div></div></div>
+          <div class="home-rail" id="rail-radio"><div class="home-rail-head"><h2>Radios à découvrir</h2><span class="ai-scan-state">Radio Browser + Gemini</span></div><p class="home-rail-comment" id="comment-radio">Une sélection de stations radio.</p><div class="home-rail-track" id="track-radio"><div class="feature-loading">Chargement…</div></div></div>
+          <div class="home-rail" id="rail-tv"><div class="home-rail-head"><h2>Chaînes TV à découvrir</h2><span class="ai-scan-state" id="tvScanState">Analyse IA au chargement</span></div><p class="home-rail-comment" id="comment-tv">Les chaînes de votre playlist.</p><div class="home-rail-track" id="track-tv"><div class="feature-loading">Chargement de la playlist…</div></div></div>
+        </section>
+        <section id="featureSection" class="channels-section feature-hidden"><div class="section-heading channels-heading"><div><span class="mini-overline">VOTRE UNIVERS VODLUXE</span><h2 id="featureTitle">Films populaires</h2><p id="featureDescription" class="subheading">Découvrez votre catalogue.</p></div><button class="outline-button" id="featureRefresh">Actualiser</button></div><div id="featureGrid" class="feature-grid"><div class="feature-loading">Sélectionnez une rubrique.</div></div></section>
+
+        <footer class="footer"><span>© 2026 <b>VodLuxe</b> — Une expérience TV plus élégante.</span><span>TV : <b>Clappr</b> · Radio : <b>Howler.js</b> · Films : <b>Video.js</b></span></footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="settingsModal" aria-hidden="true">
+    <section class="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <button class="modal-close" id="closeSettings" aria-label="Fermer">×</button>
+      <span class="mini-overline">CONFIGURATION</span><h2 id="settingsTitle">Paramètres IPTV</h2>
+      <p>Utilisez une playlist M3U publique ou votre propre source.</p>
+      <label class="field-label" for="playlistUrl">URL DE LA PLAYLIST M3U</label>
+      <input class="url-input" id="playlistUrl" type="url" value="https://iptv-org.github.io/iptv/languages/fra.m3u">
+      <label class="field-label" for="geminiApiKey">CLÉ API GEMINI (MODE TEST EXPRESS)</label>
+      <input class="url-input" id="geminiApiKey" type="password" autocomplete="off" placeholder="Collez votre clé API Gemini">
+      <label class="field-label" for="geminiModel">MODÈLE GEMINI</label>
+      <input class="url-input" id="geminiModel" type="text" value="gemini-3.5-flash-lite" autocomplete="off">
+      <label class="field-label" for="tmdbApiKey">CLÉ API TMDB</label>
+      <input class="url-input" id="tmdbApiKey" type="password" autocomplete="off" placeholder="Clé API TMDB">
+      <div class="modal-buttons"><button class="outline-button" id="chooseFileButton">Importer un fichier .m3u</button><button class="primary-button" id="savePlaylistButton">Charger la playlist</button></div>
+      <input id="playlistFile" type="file" accept=".m3u,.m3u8,text/plain" hidden>
+      <p class="modal-note">Les flux sont fournis par les sources de la playlist. Leur disponibilité, leur format et les droits de diffusion dépendent de chaque fournisseur.</p>
+      <div class="source-status" id="sourceStatus">Source : playlist France IPTV-ORG</div>
     </section>
-    <section class="cards">
-      <article><span>01</span><h2>WebView</h2><p>Interface web locale avec stockage DOM.</p></article>
-      <article><span>02</span><h2>Assets</h2><p>Playlists, EPG, images, scripts et styles.</p></article>
-      <article><span>03</span><h2>Android</h2><p>Accès natif contrôlé aux fonctions du téléphone.</p></article>
-    </section>
-    <footer>Qeria · Version 1.0 · Offline ready</footer>
-  </main>
-  <script src="script.js"></script>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1V10Z"/></symbol>
+    <symbol id="i-live" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 4h3m-3 3h7"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.7c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.5 2.6-1.7-.7a8 8 0 0 1-1.8 1l-.3 1.9h-3l-.3-1.9a8 8 0 0 1-1.8-1l-1.7.7-1.5-2.6 1.4-1.1a7 7 0 0 1 0-2l-1.4-1.1 1.5-2.6 1.7.7a8 8 0 0 1 1.8-1l.3-1.9h3l.3 1.9a8 8 0 0 1 1.8 1l1.7-.7 1.5 2.6-1.4 1.1a7 7 0 0 1 0 2Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 12.5-3"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+const DEFAULT_PLAYLIST = "https://iptv-org.github.io/iptv/languages/fra.m3u";
+const GEMINI_MODEL = "gemini-3.5-flash-lite";
+const DEFAULT_GEMINI_KEY = "AQ.Ab8RN6IRc-7ATl0SiC21ywilPb2YFPBgsBtIIfz12N1YU9dQcg";
+const state = { channels: [], visible: 20, category: "all", filter: "all", sort: "az", current: null, player: null, epg: {}, favorites: new Set(JSON.parse(localStorage.getItem("vodluxe-favorites") || "[]")), playlistUrl: DEFAULT_PLAYLIST };
+const $ = (s, root=document) => root.querySelector(s);
+const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+const icon = (id) => `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
+
+function toast(message){const el=$("#toast");if(!el){console.info("[VodLuxe]",message);return}el.textContent=message;el.classList.add("show");clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2800)}
+function escapeHTML(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function safeHostLink(value){try{const u=new URL(value);if(!/^https?:$/.test(u.protocol))return "Radio Browser";return `<a href="${escapeHTML(u.href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(u.hostname)}</a>`}catch{return "Radio Browser"}}
+function parseM3U(text){
+  const lines=text.replace(/^\uFEFF/,"").split(/\r?\n/); const list=[]; let meta=null;
+  for(const raw of lines){const line=raw.trim();if(!line)continue;
+    if(line.startsWith("#EXTINF")){const attrs={};for(const m of line.matchAll(/([\w-]+)="([^"]*)"/g))attrs[m[1]]=m[2];const comma=line.lastIndexOf(",");meta={name:comma>=0?line.slice(comma+1).trim():(attrs['tvg-name']||"Chaîne sans nom"),logo:attrs['tvg-logo']||"",group:attrs['group-title']||"Autres",id:attrs['tvg-id']||"",url:""};}
+    else if(!line.startsWith("#")&&meta){meta.url=line;list.push(meta);meta=null;}
+  }
+  return list;
+}
+function categoryName(group){const g=(group||"").toLowerCase();if(/sport/.test(g))return"Sport";if(/news|info/.test(g))return"Information";if(/movie|film|cinema/.test(g))return"Cinéma";if(/music/.test(g))return"Musique";if(/kids|child/.test(g))return"Jeunesse";if(/document/.test(g))return"Documentaire";return group||"Autres"}
+function initials(name){return (name||"V").replace(/[^A-Za-zÀ-ÿ0-9 ]/g,"").split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join("").toUpperCase()||"V"}
+function channelLogo(ch, cls=""){return ch.logo?`<img class="${cls}" src="${escapeHTML(ch.logo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo-fallback',textContent:'${escapeHTML(initials(ch.name))}'}))">`:`<span class="logo-fallback">${escapeHTML(initials(ch.name))}</span>`}
+function renderCategories(){
+  const counts={};state.channels.forEach(c=>{const n=categoryName(c.group);counts[n]=(counts[n]||0)+1});
+  const order=["Sport","Information","Cinéma","Musique","Jeunesse","Documentaire","Autres"];
+  $("#categoryNav").innerHTML=`<button class="category-item ${state.category==="all"?"selected":""}" data-category="all"><span class="cat-icon">✦</span> Toutes les chaînes</button>`+order.filter(n=>counts[n]).map(n=>`<button class="category-item ${state.category===n?"selected":""}" data-category="${escapeHTML(n)}"><span class="cat-icon">${({Sport:"◉",Information:"▤",Cinéma:"▣",Musique:"♫",Jeunesse:"✧",Documentaire:"◈",Autres:"◇"})[n]}</span>${escapeHTML(n)} <small style="margin-left:auto;color:#72677f">${counts[n]}</small></button>`).join("");
+  $$(".category-item").forEach(b=>b.addEventListener("click",()=>{state.category=b.dataset.category;state.visible=20;renderCategories();renderChannels()}));
+}
+function filteredChannels(){
+  let arr=state.channels.filter(c=>state.category==="all"||categoryName(c.group)===state.category);
+  if(state.filter==="favorites")arr=arr.filter(c=>state.favorites.has(c.url));
+  const q=$("#searchInput").value.trim().toLowerCase();if(q)arr=arr.filter(c=>(c.name+" "+c.group).toLowerCase().includes(q));
+  if(state.sort==="az")arr.sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+  else if(state.sort==="za")arr.sort((a,b)=>b.name.localeCompare(a.name,"fr"));
+  return arr;
+}
+function renderChannels(){
+  const arr=filteredChannels();$("#channelCount").textContent=arr.length;$("#channelsTitle").innerHTML=`${state.filter==="favorites"?"Vos favoris":state.category==="all"?"Chaînes populaires":escapeHTML(state.category)} <span class="count-badge">${arr.length}</span>`;
+  const grid=$("#channelGrid");if(!arr.length){grid.innerHTML=`<div class="empty-state">${state.channels.length?"Aucune chaîne ne correspond à votre recherche.":"Aucune chaîne chargée."}</div>`;$("#loadMoreButton").hidden=true;return}
+  grid.innerHTML=arr.slice(0,state.visible).map((c,i)=>`<article class="channel-card" style="animation-delay:${Math.min(i*25,300)}ms" data-aos="fade-up"><div class="channel-card-top"><div class="channel-logo">${channelLogo(c)}</div><span class="card-live">LIVE</span><button class="card-fav ${state.favorites.has(c.url)?"is-favorite":""}" data-fav="${encodeURIComponent(c.url)}" aria-label="Favori">${icon("i-heart")}</button></div><h3 title="${escapeHTML(c.name)}">${escapeHTML(c.name)}</h3><p>${escapeHTML(c.group||"Chaîne TV")}</p><p class="ai-description">${escapeHTML(channelDescriptions[c.url]||"Description IA en attente…")}</p><div class="card-bottom"><span class="card-category">${escapeHTML(categoryName(c.group))}</span><button class="play-card" data-play="${encodeURIComponent(c.url)}" title="Regarder">${icon("i-live")}</button></div></article>`).join("");
+  $("#loadMoreButton").hidden=arr.length<=state.visible;
+  $$("[data-play]").forEach(b=>b.addEventListener("click",()=>playChannel(decodeURIComponent(b.dataset.play))));
+  $$("[data-fav]").forEach(b=>b.addEventListener("click",()=>toggleFavorite(decodeURIComponent(b.dataset.fav))));
+  if(window.AOS)AOS.refresh();
+}
+function toggleFavorite(url){if(state.favorites.has(url))state.favorites.delete(url);else state.favorites.add(url);localStorage.setItem("vodluxe-favorites",JSON.stringify([...state.favorites]));renderChannels();renderUpNext();updateFavoriteButton()}
+function updateFavoriteButton(){const b=$("#favoriteCurrent");b.classList.toggle("is-favorite",!!state.current&&state.favorites.has(state.current.url))}
+function createPlayer(source){
+  if(!window.Clappr){toast("Clappr n'a pas pu être chargé. Vérifiez votre connexion.");return}
+  if(state.player){state.player.destroy();state.player=null}
+  $("#player").innerHTML="";
+  state.player=new Clappr.Player({source,parentId:"#player",width:"100%",height:"100%",autoPlay:true,mute:false,playback:{playInline:true, hlsjsConfig:{enableWorker:true}},mediacontrol:{seekbar:"#c36bff",buttons:"#f1c4ff"},watermark:"",disableErrorScreen:false,events:{onError:()=>toast("Flux indisponible ou format non pris en charge.")}});
+}
+
+function getGeminiKey(){
+  const field=$("#geminiApiKey");
+  return (field&&field.value.trim()) || localStorage.getItem("vodluxe-gemini-key") || DEFAULT_GEMINI_KEY;
+}
+function formatProgramTime(value){
+  if(!value)return "Horaire non confirmé";
+  const d=new Date(value);
+  return Number.isNaN(d.getTime())?String(value):new Intl.DateTimeFormat("fr-FR",{hour:"2-digit",minute:"2-digit",timeZone:"Africa/Kinshasa"}).format(d);
+}
+function renderAiGuide(data,sources=[]){
+  const status=$("#aiGuideStatus"),list=$("#aiGuidePrograms"),links=$("#aiGuideSources");
+  if(!status||!list||!links)return;
+  const current=data.current_program||null;
+  status.classList.remove("error");
+  status.textContent=data.channel_description||"Informations trouvées pour cette chaîne.";
+  if(current){
+    $("#nowProgram").textContent=current.title||"Programme identifié";
+    $("#nextProgram").textContent=current.summary||"Programme en cours selon les informations trouvées.";
+    $("#guideFeatureTitle").textContent=current.title||data.channel_name||state.current?.name||"Programme actuel";
+    $("#guideFeatureDescription").textContent=current.summary||data.channel_description||"";
+  }else{
+    $("#nowProgram").textContent="Programme actuel non confirmé";
+    $("#nextProgram").textContent="Aucune information fiable trouvée pour l'instant.";
+    $("#guideFeatureTitle").textContent=data.channel_name||state.current?.name||"Chaîne TV";
+    $("#guideFeatureDescription").textContent=data.channel_description||"Aucun programme en cours confirmé.";
+  }
+  const items=[];
+  if(current)items.push({...current,_current:true});
+  (Array.isArray(data.next_programs)?data.next_programs:[]).forEach(p=>items.push(p));
+  list.innerHTML=items.length?items.slice(0,6).map(p=>`<article class="ai-program ${p._current?"current":""}"><div class="ai-program-top"><span>${p._current?"● EN COURS":"À VENIR"}</span><span>${escapeHTML(formatProgramTime(p.start_time))}${p.end_time?" – "+escapeHTML(formatProgramTime(p.end_time)):""}</span></div><b>${escapeHTML(p.title||"Programme non identifié")}</b><p>${escapeHTML(p.summary||p.description||"Description indisponible.")}</p></article>`).join(""):`<div class="ai-guide-status">Aucun programme vérifiable n'a été trouvé.</div>`;
+  links.innerHTML=sources.slice(0,5).map(s=>s.uri?`<a href="${escapeHTML(s.uri)}" target="_blank" rel="noopener noreferrer">${escapeHTML((s.title||"Source").slice(0,42))}</a>`:"").join("");
+}
+async function analyzeChannelWithAI(channel=state.current){
+  if(!channel){toast("Sélectionnez d'abord une chaîne.");return}
+  const button=$("#analyzeGuideButton"),status=$("#aiGuideStatus"),list=$("#aiGuidePrograms"),links=$("#aiGuideSources");
+  if(!status)return;
+  const key=getGeminiKey();
+  if(!key){status.classList.add("error");status.textContent="Ajoutez une clé API Gemini dans Paramètres.";return}
+  if(button){button.disabled=true;button.textContent="Recherche en cours…"}
+  status.classList.remove("error");status.textContent="Gemini analyse les informations de cette chaîne…";
+  if(list)list.innerHTML="";if(links)links.innerHTML="";
+  const prompt=`Tu es un assistant de guide TV. Recherche sur le Web des informations actuelles et vérifiables sur cette chaîne : "${channel.name}". Groupe M3U : "${channel.group||"inconnu"}". Identifiant tvg-id : "${channel.id||"absent"}". Pays supposé : France si aucun pays plus pertinent n'est indiqué. Fuseau horaire d'affichage : Africa/Kinshasa (UTC+1). Date et heure actuelles : ${new Date().toISOString()}.
+À partir de tes connaissances et des informations accessibles dans ta réponse, identifie la chaîne exacte, son pays, son site officiel et sa grille de programmes actuelle. Ne confonds pas les chaînes homonymes. Si tu ne peux pas consulter des informations Web actuelles, indique-le clairement. Fournis un JSON strict : nom de chaîne, pays, description courte, site officiel si trouvé, programme actuellement diffusé avec horaires et résumé, puis jusqu'à 5 programmes à venir. Les horaires doivent être ISO 8601 avec fuseau. N'invente jamais une émission ni un horaire. Si aucune source fiable ne confirme les programmes, current_program doit être null et next_programs doit être [].`;
+  const schema={type:"OBJECT",properties:{
+    channel_name:{type:"STRING"},country:{type:"STRING"},channel_description:{type:"STRING"},official_website:{type:"STRING"},
+    current_program:{type:"OBJECT",nullable:true,properties:{title:{type:"STRING"},start_time:{type:"STRING"},end_time:{type:"STRING"},summary:{type:"STRING"}},required:["title","start_time","end_time","summary"]},
+    next_programs:{type:"ARRAY",items:{type:"OBJECT",properties:{title:{type:"STRING"},start_time:{type:"STRING"},end_time:{type:"STRING"},summary:{type:"STRING"}},required:["title","start_time","end_time","summary"]}}
+  },required:["channel_name","country","channel_description","current_program","next_programs"]};
+  try{
+    const model=localStorage.getItem("vodluxe-gemini-model")||$("#geminiModel")?.value.trim()||GEMINI_MODEL;
+    const response=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`,{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({contents:[{role:"user",parts:[{text:prompt+"\nRéponds uniquement avec un JSON valide conforme à la structure demandée."}]}],generationConfig:{responseMimeType:"application/json",responseSchema:schema}})
+    });
+    const payload=await response.json();
+    if(!response.ok)throw new Error(payload?.error?.message||`Erreur API Gemini (${response.status})`);
+    const candidate=payload.candidates?.[0],raw=candidate?.content?.parts?.map(p=>p.text||"").join("").trim();
+    if(!raw)throw new Error("Gemini n'a retourné aucun contenu. Vérifiez la clé, les quotas et l'accès à Google Search.");
+    const data=JSON.parse(raw),grounding=candidate?.groundingMetadata||{};
+    const sources=(grounding.groundingChunks||[]).map(x=>x.web).filter(Boolean);
+    state.epg[channel.url]={...data,updatedAt:new Date().toISOString(),sources};
+    renderAiGuide(data,sources);
+    if(!sources.length&&grounding.webSearchQueries?.length){
+      links.innerHTML=`<a href="https://www.google.com/search?q=${encodeURIComponent(grounding.webSearchQueries[0])}" target="_blank" rel="noopener noreferrer">Voir la recherche Google</a>`;
+    }
+    toast("Guide IA actualisé pour "+channel.name);
+  }catch(err){
+    console.error("VodLuxe Gemini EPG:",err);status.classList.add("error");status.textContent=err.message||"Impossible de récupérer le guide IA.";
+    toast("Erreur Gemini : vérifiez la clé API et la connexion.");
+  }finally{if(button){button.disabled=false;button.textContent="Analyser la chaîne"}}
+}
+
+function playChannel(url){
+  const ch=state.channels.find(c=>c.url===url);if(!ch)return;
+  state.current=ch;updateFavoriteButton();
+  $("#nowChannelName").textContent=ch.name;$("#nowChannelCategory").textContent=categoryName(ch.group);
+  openMediaSheet({kind:"tv",title:ch.name,subtitle:ch.group||"Télévision",logo:ch.logo,source:ch.url,channel:ch});
+  $("#currentChannelTitle").textContent=ch.name;$("#currentChannelLogo").innerHTML=channelLogo(ch);
+  $("#nowProgram").textContent="Recherche du programme actuel…";$("#nextProgram").textContent=ch.group||"Télévision";
+  analyzeChannelWithAI(ch);
+  $("#guideFeatureTitle").textContent=ch.name;$("#guideFeatureDescription").textContent="Chaîne sélectionnée — guide disponible dans l'onglet Guide TV.";
+  if(state.epg[ch.url])renderAiGuide(state.epg[ch.url],state.epg[ch.url].sources||[]);
+  toast("Ouverture de "+ch.name);
+}
+function renderUpNext(){const picks=state.channels.filter(c=>!state.current||c.url!==state.current.url).slice(0,4);$("#upNextList").innerHTML=picks.length?picks.map(c=>`<button class="up-next-item" data-upplay="${encodeURIComponent(c.url)}"><span class="up-next-logo">${channelLogo(c)}</span><span class="up-next-copy"><b>${escapeHTML(c.name)}</b><small>${escapeHTML(c.group||"Télévision")}</small></span><span style="color:#9e6ab9">›</span></button>`).join(""):`<div class="empty-mini">Aucune chaîne à afficher.</div>`;$$("[data-upplay]").forEach(b=>b.addEventListener("click",()=>playChannel(decodeURIComponent(b.dataset.upplay))))}
+async function loadPlaylist(url=state.playlistUrl){
+  $("#channelGrid").innerHTML=`<div class="loading-card"><span class="loader"></span><b>Chargement de la playlist</b><small>Analyse des chaînes M3U…</small></div>`;
+  try{const res=await fetch(url,{cache:"no-store"});if(!res.ok)throw new Error("HTTP "+res.status);const text=await res.text();const parsed=parseM3U(text);if(!parsed.length)throw new Error("Aucune entrée M3U trouvée");state.channels=parsed;state.playlistUrl=url;state.visible=20;$("#playlistUrl").value=url;$("#sourceStatus").textContent=`Source chargée : ${parsed.length} chaînes`;renderCategories();renderChannels();renderUpNext();renderHomeTvRail();scanTvChannelsWithAI();loadHomeDiscovery();toast(`${parsed.length} chaînes chargées`)}
+  catch(err){console.error("VodLuxe — erreur de chargement M3U :",err);const grid=$("#channelGrid");if(grid)grid.innerHTML=`<div class="empty-state">Impossible de récupérer cette playlist depuis le navigateur.<br><br><b>${escapeHTML(err?.message||"Erreur inconnue")}</b><br><br>Vous pouvez importer le fichier .m3u depuis Paramètres ou activer un proxy CORS sur votre serveur.</div>`;const status=$("#sourceStatus");if(status)status.textContent="Échec du chargement — importez un fichier M3U";toast("Chargement impossible. Essayez l'import M3U.");}
+}
+function toggleSettings(open){$("#settingsModal").classList.toggle("open",open);$("#settingsModal").setAttribute("aria-hidden",String(!open))}
+
+const RADIO_API = "https://de1.api.radio-browser.info/json/stations/bycountrycodeexact/FR?hidebroken=true&order=votes&reverse=true&limit=120";
+const FILM_IMAGE = "https://image.tmdb.org/t/p/w500";
+let activeView = "home", radioStations = [], movies = [];
+const channelDescriptions = Object.create(null), radioDescriptions = Object.create(null);
+let homeLoaded=false;
+function setFeatureView(view){
+  activeView=view;
+  const isFeature=view==="films"||view==="radio";
+  $("#homeDiscovery").classList.toggle("feature-hidden",view!=="home");
+  $("#featuredGrid").classList.toggle("feature-hidden",isFeature);
+  $("#channelsSection").classList.toggle("feature-hidden",isFeature);
+  $("#featureSection").classList.toggle("feature-hidden",!isFeature);
+  $("#pageTitle").textContent=view==="films"?"Films":view==="radio"?"Radios France":view==="live"?"En direct":view==="guide"?"Guide TV":view==="favorites"?"Favoris":"Accueil";
+  $("#featureTitle").textContent=view==="films"?"Films populaires":"Radios françaises";
+  $("#featureDescription").textContent=view==="films"?"Découvrez les films et leurs informations.":"Stations françaises : logo, nom, source, pays et présentation IA.";
+  $("#searchInput").placeholder=view==="films"?"Rechercher un film...":view==="radio"?"Rechercher une radio...":"Rechercher une chaîne...";
+  if(view==="films"&&!movies.length)loadMovies();
+  if(view==="radio"&&!radioStations.length)loadFrenchRadios();
+  if(isFeature)renderFeatureCards();
+}
+const DEFAULT_TMDB_KEY = "9d2867cd27799fdbb027236b8a83b05c";
+function getTmdbKey(){return $("#tmdbApiKey")?.value.trim()||localStorage.getItem("vodluxe-tmdb-key")||DEFAULT_TMDB_KEY}
+async function loadMovies(){
+  const grid=$("#featureGrid");grid.innerHTML='<div class="feature-loading"><span class="loader"></span><br>Chargement des films…</div>';
+  const key=getTmdbKey();if(!key){grid.innerHTML='<div class="feature-loading">Ajoutez votre clé API TMDB dans Paramètres pour afficher le catalogue de films.</div>';return}
+  try{const url=`https://api.themoviedb.org/3/trending/all/week?api_key=${encodeURIComponent(key)}&language=fr-FR&page=1`;const r=await fetch(url);const d=await r.json();if(!r.ok)throw new Error(d.status_message||`TMDB ${r.status}`);movies=(d.results||[]).filter(x=>x.media_type==='movie'||x.media_type==='tv');renderFeatureCards();}
+  catch(e){grid.innerHTML=`<div class="feature-loading">Impossible de charger les films : ${escapeHTML(e.message)}</div>`}
+}
+async function searchMovies(q){if(!q.trim())return loadMovies();const key=getTmdbKey();if(!key)return;try{const r=await fetch(`https://api.themoviedb.org/3/search/multi?api_key=${encodeURIComponent(key)}&language=fr-FR&query=${encodeURIComponent(q)}`);const d=await r.json();if(!r.ok)throw new Error(d.status_message||"Erreur TMDB");movies=(d.results||[]).filter(x=>x.media_type==='movie'||x.media_type==='tv');renderFeatureCards()}catch(e){toast("Recherche films : "+e.message)}}
+async function loadFrenchRadios(){
+ const grid=$("#featureGrid");grid.innerHTML='<div class="feature-loading"><span class="loader"></span><br>Recherche des stations radio françaises…</div>';
+ try{const r=await fetch(RADIO_API,{cache:"no-store"});if(!r.ok)throw new Error("Radio Browser HTTP "+r.status);radioStations=await r.json();renderFeatureCards();renderHomeRadioRail();scanRadioWithAI();}
+ catch(e){grid.innerHTML=`<div class="feature-loading">Impossible de récupérer les radios : ${escapeHTML(e.message)}. Réessayez ou vérifiez le réseau.</div>`}
+}
+function renderHomeMovieRail(id,items,type){
+ const track=$('#track-'+id);if(!track)return;
+ track.innerHTML=items.slice(0,7).map(m=>{const title=m.title||m.name||'Sans titre',year=(m.release_date||m.first_air_date||'').slice(0,4),poster=m.poster_path?FILM_IMAGE+m.poster_path:'';return `<button class="home-rail-card" data-open-film="${m.id}" data-filmtype="${type}">${poster?`<img src="${escapeHTML(poster)}" loading="lazy" alt="">`:'<div class="rail-placeholder">▣</div>'}<b>${escapeHTML(title)}</b><small>${escapeHTML(year||'Date non précisée')} · ★ ${Number(m.vote_average||0).toFixed(1)}/10</small><p>${escapeHTML((m.overview||'Description non disponible.').slice(0,125))}</p></button>`}).join('')||'<div class="feature-loading">Aucun contenu disponible.</div>';
+}
+function renderHomeRadioRail(){const track=$('#track-radio');if(!track)return;track.innerHTML=radioStations.slice(0,7).map((r,i)=>`<button class="home-rail-card" data-radio-play="${i}">${r.favicon?`<img class="rail-logo" src="${escapeHTML(r.favicon)}" loading="lazy" alt="" onerror="this.outerHTML='<div class=\'rail-placeholder rail-logo\'>♫</div>'">`:'<div class="rail-placeholder rail-logo">♫</div>'}<b>${escapeHTML(r.name||'Radio')}</b><small>${escapeHTML(r.tags||r.country||'Radio')}</small><p>${escapeHTML(radioDescriptions[r.stationuuid]||'Présentation IA en cours de génération…')}</p></button>`).join('')||'<div class="feature-loading">Aucune station radio trouvée.</div>';}
+function renderHomeTvRail(){const track=$('#track-tv');if(!track)return;track.innerHTML=state.channels.slice(0,7).map(c=>`<button class="home-rail-card" data-play="${encodeURIComponent(c.url)}">${c.logo?`<img class="rail-logo" src="${escapeHTML(c.logo)}" loading="lazy" alt="" onerror="this.outerHTML='<div class=\'rail-placeholder rail-logo\'>TV</div>'">`:'<div class="rail-placeholder rail-logo">TV</div>'}<b>${escapeHTML(c.name)}</b><small>${escapeHTML(categoryName(c.group))}</small><p>${escapeHTML(channelDescriptions[c.url]||'Analyse Gemini en cours…')}</p></button>`).join('')||'<div class="feature-loading">Chargez une playlist TV pour afficher les chaînes.</div>';}
+async function loadHomeDiscovery(){
+ if(homeLoaded)return;homeLoaded=true;
+ const key=getTmdbKey();
+ if(key){try{const paths=[['popular-movies','/movie/popular','movie'],['new-movies','/movie/now_playing','movie'],['popular-series','/tv/popular','tv']];const results=await Promise.all(paths.map(async([id,path,type])=>{const d=await tmdb(path);renderHomeMovieRail(id,(d.results||[]).slice(0,7),type);return [id,(d.results||[]).slice(0,7)]}));
+  movies=[...new Map(results.flatMap(([,items])=>items).map(x=>[String(x.id),x])).values()];
+  for(const [id,items] of results){const names=items.map(x=>x.title||x.name).join(', ');try{$('#comment-'+id).textContent=await geminiGenerate(`En français, rédige un commentaire éditorial bref (une phrase, 20 mots maximum) présentant ce carrousel VodLuxe. Ne prétends pas avoir vu les films. Catégorie: ${id}. Titres: ${names}.`)}catch(e){console.warn('Gemini commentaire '+id,e)}}
+ }catch(e){['popular-movies','new-movies','popular-series'].forEach(id=>$('#track-'+id).innerHTML=`<div class="feature-loading">Catalogue indisponible : ${escapeHTML(e.message)}</div>`);}}
+ try{if(!radioStations.length){const r=await fetch(RADIO_API,{cache:'no-store'});if(!r.ok)throw new Error('Radio Browser '+r.status);radioStations=await r.json()}renderHomeRadioRail();const radios=radioStations.slice(0,7);for(const r of radios){if(!radioDescriptions[r.stationuuid]){try{radioDescriptions[r.stationuuid]=await geminiGenerate(`Présente brièvement cette station radio en français, 1 phrase maximum. N'invente aucune information. Nom: ${r.name}; pays: ${r.country}; genres: ${r.tags}; site: ${r.homepage}.`)}catch(e){radioDescriptions[r.stationuuid]=r.tags||'Station radio en direct.'}}}renderHomeRadioRail();try{$('#comment-radio').textContent=await geminiGenerate('Rédige une phrase courte en français pour introduire une sélection de stations radio françaises. Ton éditorial, sans inventer de faits.')}catch(e){} }catch(e){$('#track-radio').innerHTML=`<div class="feature-loading">Radios indisponibles : ${escapeHTML(e.message)}</div>`}
+}
+async function scanTvChannelsWithAI(){
+ const batch=state.channels.slice(0,12);if(!batch.length||batch.every(c=>channelDescriptions[c.url]))return;const status=$('#tvScanState');if(status)status.textContent='Gemini analyse les chaînes…';
+ try{const payload=batch.map(c=>({name:c.name,category:c.group||'Autres',id:c.id||''}));const raw=await geminiGenerate(`Tu es un guide média. Pour chaque chaîne de cette liste, rédige une description factuelle très courte (maximum 18 mots), en français, basée sur les informations connues. N'invente pas de programmes ni de faits. Si l'identité est incertaine, écris simplement « Chaîne TV — contenu à confirmer ». Retourne uniquement un JSON objet dont les clés sont les noms exacts et les valeurs les descriptions. Chaînes: ${JSON.stringify(payload)}`);let data;try{data=JSON.parse(raw.replace(/^```json|```$/g,'').trim())}catch{data={}};batch.forEach(c=>{channelDescriptions[c.url]=data[c.name]||'Chaîne TV — contenu à confirmer.'});renderHomeTvRail();renderChannels();if(status)status.textContent='Descriptions IA prêtes';try{$('#comment-tv').textContent=await geminiGenerate('Rédige une phrase de présentation de ce carrousel de chaînes TV. Ton éditorial, en français, sans inventer. Extrait des chaînes: '+batch.map(c=>c.name).join(', '))}catch(e){}
+ }catch(e){console.warn('Scan Gemini TV',e);if(status)status.textContent='Descriptions automatiques indisponibles';batch.forEach(c=>channelDescriptions[c.url]=c.group||'Chaîne TV');renderHomeTvRail()}
+}
+async function scanRadioWithAI(){if(!radioStations.length)return;const batch=radioStations.slice(0,7);for(const r of batch){if(radioDescriptions[r.stationuuid])continue;try{radioDescriptions[r.stationuuid]=await geminiGenerate(`Présente cette station radio en français en une phrase courte. Ne suppose rien au-delà des données. Nom: ${r.name}; pays: ${r.country}; tags: ${r.tags}; site: ${r.homepage}.`)}catch(e){radioDescriptions[r.stationuuid]=r.tags||'Station radio.'}}renderHomeRadioRail();}
+function renderFeatureCards(){
+ const grid=$("#featureGrid"),q=$("#searchInput").value.trim().toLowerCase();
+ if(activeView==="films"){
+  const list=movies.filter(m=>(m.title||m.original_title||"").toLowerCase().includes(q));
+  grid.innerHTML=list.length?list.map(m=>`<article class="feature-card film-feature-card" role="button" tabindex="0" aria-label="Voir ${escapeHTML(m.title||m.name||'le film')}" data-open-film="${m.id}" data-filmtype="${m.media_type|| (m.name?'tv':'movie')}"><img class="feature-poster" src="${m.poster_path?FILM_IMAGE+m.poster_path:""}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><h3>${escapeHTML(m.title||m.name||m.original_title||"Film")}</h3><div class="feature-meta">${m.media_type==='tv'?'Série':'Film'} · ${escapeHTML((m.release_date||m.first_air_date||"").slice(0,4)||"Date inconnue")} · ★ ${Number(m.vote_average||0).toFixed(1)}</div><p>${escapeHTML((m.overview||"Aucun synopsis disponible.").slice(0,170))}</p><div class="feature-actions"><button class="outline-button" data-film="${m.id}" data-filmtype="${m.media_type|| (m.name?'tv':'movie')}">Voir la fiche</button></div></article>`).join(""):'<div class="feature-loading">Aucun film trouvé.</div>';
+ }else if(activeView==="radio"){
+  const list=radioStations.filter(r=>(r.name+" "+(r.country||"")+" "+(r.tags||"")).toLowerCase().includes(q));
+  grid.innerHTML=list.length?list.slice(0,100).map(r=>{const sourceIndex=radioStations.indexOf(r);return `<article class="feature-card"><div style="display:flex;align-items:center;gap:10px"><img class="feature-logo" src="${escapeHTML(r.favicon||"")}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><div><h3>${escapeHTML(r.name||"Radio sans nom")}</h3><div class="feature-meta">${escapeHTML(r.country||"France")} · ${escapeHTML(r.codec||"Audio")}</div></div></div><p>Source : ${safeHostLink(r.homepage)}</p><p class="ai-description" id="radio-ai-${sourceIndex}">${escapeHTML(radioDescriptions[r.stationuuid]||'Description IA en attente…')}</p><div class="feature-actions"><button class="outline-button" data-radio-ai="${sourceIndex}">Description IA</button><button class="primary-button" data-radio-play="${sourceIndex}">Écouter</button></div></article>`}).join(""):'<div class="feature-loading">Aucune radio trouvée.</div>';
+  $$('[data-radio-ai]').forEach(b=>b.addEventListener('click',()=>describeRadio(Number(b.dataset.radioAi))));
+  $$('[data-radio-play]').forEach(b=>b.addEventListener('click',()=>playRadio(Number(b.dataset.radioPlay))));
+ }
+}
+async function geminiGenerate(prompt){
+ const key=getGeminiKey();if(!key)throw new Error("Ajoutez une clé API Gemini dans Paramètres.");
+ const model=localStorage.getItem("vodluxe-gemini-model")||$("#geminiModel")?.value.trim()||"gemini-3.5-flash-lite";
+ const endpoint=`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`;
+ const r=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{role:"user",parts:[{text:prompt}]}],generationConfig:{temperature:0.4,maxOutputTokens:220}})});
+ const d=await r.json();if(!r.ok)throw new Error(d.error?.message||`Gemini API ${r.status}`);
+ return d.candidates?.[0]?.content?.parts?.map(p=>p.text||"").join("").trim()||"Aucune réponse générée.";
+}
+async function describeRadio(i){const r=radioStations[i];const target=$("#radio-ai-"+i);if(!r||!target)return;target.textContent="Gemini rédige une présentation…";
+ try{target.textContent=await geminiGenerate(`Rédige en français une description concise (2 phrases maximum) de cette station radio. N'invente pas de faits non fournis. Nom: ${r.name}; pays: ${r.country}; site: ${r.homepage}; tags: ${r.tags}; codec: ${r.codec}. Si les informations sont insuffisantes, reste général et précise le type de contenu seulement si les tags le permettent.`)}catch(e){target.textContent="Erreur IA : "+e.message;}
+}
+function playRadio(i){
+ const r=radioStations[i];if(!r)return;const url=r.url_resolved||r.url;if(!url)return toast("Flux radio indisponible.");
+ state.current={name:r.name,url,logo:r.favicon||"",group:r.tags||"Radio",id:r.stationuuid||"",radio:r};updateFavoriteButton();$("#nowChannelName").textContent=r.name;$("#nowChannelCategory").textContent=r.tags||"Radio";
+ openMediaSheet({kind:"radio",title:r.name,subtitle:(r.tags||"Radio")+" · "+(r.country||"France"),logo:r.favicon,source:url,station:r});
+ $("#currentChannelTitle").textContent=r.name;$("#nowProgram").textContent="Émission en cours non confirmée";$("#nextProgram").textContent=radioDescriptions[r.stationuuid]||r.country||"Radio en direct";
+ $("#currentChannelLogo").innerHTML=r.favicon?`<img src="${escapeHTML(r.favicon)}" alt="">`:'<span class="logo-fallback">♫</span>';toast("Lecture radio : "+r.name);
+}
+
+
+/* ---------------- Immersive media sheet ---------------- */
+let sheetState={kind:null,player:null,howl:null,video:null,selectedMovie:null,filmDetails:null,closeTimer:null};
+function ensureMediaSheet(){
+ if($('#vlSheet'))return;
+ document.body.insertAdjacentHTML('beforeend',`<div class="vl-sheet-backdrop" id="vlBackdrop"></div><section class="vl-sheet" id="vlSheet" aria-modal="true" role="dialog"><div class="vl-sheet-grip"></div><header class="vl-sheet-head"><span class="vl-sheet-title" id="vlSheetTitle">VodLuxe Player</span><span class="vl-sheet-kind" id="vlSheetKind">MEDIA</span><button class="vl-sheet-close" id="vlSheetClose" aria-label="Fermer">×</button></header><div class="vl-player-wrap" id="vlPlayerWrap"><div class="vl-player-mount" id="vlPlayerMount"></div><span class="vl-player-watermark">VODLUXE</span></div><div class="vl-sheet-scroll" id="vlSheetScroll"></div></section>`);
+ $('#vlBackdrop').addEventListener('click',closeMediaSheet);$('#vlSheetClose').addEventListener('click',closeMediaSheet);
+}
+function closeMediaEngines(){
+ try{if(sheetState.player){sheetState.player.destroy();sheetState.player=null}}catch(e){console.warn('Clappr cleanup',e)}
+ try{if(sheetState.howl){sheetState.howl.stop();sheetState.howl.unload();sheetState.howl=null}}catch(e){console.warn('Howler cleanup',e)}
+ try{if(sheetState.video){sheetState.video.dispose();sheetState.video=null}}catch(e){console.warn('Video.js cleanup',e)}
+}
+function openSheetBase(kind,title){
+ ensureMediaSheet();clearTimeout(sheetState.closeTimer);closeMediaEngines();sheetState.kind=kind;
+ $('#vlSheetTitle').textContent=title||'VodLuxe Player';$('#vlSheetKind').textContent=kind==='tv'?'TÉLÉVISION':kind==='radio'?'RADIO':'CINÉMA';
+ $('#vlPlayerMount').innerHTML='';$('#vlSheetScroll').innerHTML='';
+ $('#vlBackdrop').classList.add('open');$('#vlSheet').setAttribute('aria-hidden','false');$('#vlSheet').classList.add('open');document.body.style.overflow='hidden';
+}
+function closeMediaSheet(){
+ if(!$('#vlSheet'))return;$('#vlSheet').classList.remove('open');$('#vlSheet').setAttribute('aria-hidden','true');$('#vlBackdrop').classList.remove('open');document.body.style.overflow='';
+ clearTimeout(sheetState.closeTimer);sheetState.closeTimer=setTimeout(()=>{closeMediaEngines();if($('#vlPlayerMount'))$('#vlPlayerMount').innerHTML='';sheetState.kind=null},850);
+}
+function openMediaSheet(data){
+ openSheetBase(data.kind,data.title);
+ if(data.kind==='tv'){
+  $('#vlPlayerMount').innerHTML='<div id="vlClapprMount" style="width:100%;height:100%;min-height:170px"></div>';
+  if(!window.Clappr){$('#vlPlayerMount').innerHTML='<div class="vl-empty">La bibliothèque Clappr ne s’est pas chargée. Vérifiez Internet puis rechargez.</div>'}
+  else{
+   try{sheetState.player=new Clappr.Player({source:data.source,parentId:'#vlClapprMount',width:'100%',height:'100%',autoPlay:true,mute:false,playback:{playInline:true,hlsjsConfig:{enableWorker:true}},mediacontrol:{seekbar:'#c45dff',buttons:'#ff8bd8'},disableErrorScreen:false,events:{onError:()=>toast('Flux TV indisponible ou format non pris en charge.'),onReady:()=>console.info('Clappr prêt:',data.title)}})}catch(err){$('#vlPlayerMount').innerHTML=`<div class="vl-empty">Erreur du lecteur TV : ${escapeHTML(err.message)}</div>`}
+  }
+  $('#vlSheetScroll').innerHTML=`<div class="vl-meta-row"><div class="vl-info"><h2>${escapeHTML(data.title)}</h2><div class="vl-muted">${escapeHTML(data.subtitle||'Télévision en direct')}</div><p class="vl-muted">Lecture du flux IPTV sélectionné. La disponibilité dépend du serveur de diffusion.</p></div></div><h3 class="vl-block-title">Chaînes de catégorie similaire</h3><div class="vl-playlist">${renderSimilarTv(data.channel)}</div>`;
+ }else if(data.kind==='radio'){
+  $('#vlPlayerMount').innerHTML=`<div class="vl-radio-player">${data.logo?`<img src="${escapeHTML(data.logo)}" onerror="this.style.display='none'" alt="">`:''}<div class="vl-radio-disc"></div><div class="vl-radio-actions"><button id="vlRadioToggle">▶ Lecture</button><label class="vl-muted">VOLUME<input id="vlRadioVolume" aria-label="Volume radio" type="range" min="0" max="1" step=".05" value=".85"></label><span class="vl-muted" id="vlRadioStatus">Connexion au flux…</span></div></div>`;
+  if(!window.Howl){$('#vlRadioStatus').textContent='Howler.js non chargé';toast('Howler.js indisponible. Vérifiez Internet.')}
+  else{
+   try{sheetState.howl=new Howl({src:[data.source],html5:true,autoplay:false,volume:.85,preload:true,onload:()=>{$('#vlRadioStatus').textContent='Flux prêt'},onplay:()=>{$('#vlRadioToggle').textContent='Ⅱ Pause';$('#vlRadioStatus').textContent='En direct'},onpause:()=>{$('#vlRadioToggle').textContent='▶ Lecture';$('#vlRadioStatus').textContent='En pause'},onloaderror:()=>{$('#vlRadioStatus').textContent='Flux inaccessible';toast('Flux radio inaccessible ou format non pris en charge.')},onplayerror:()=>{$('#vlRadioStatus').textContent='Lecture bloquée';toast('Touchez Lecture pour autoriser la lecture radio.')}})}catch(e){$('#vlRadioStatus').textContent='Erreur lecteur';toast('Erreur Howler : '+e.message)}
+  }
+  $('#vlSheetScroll').innerHTML=`<div class="vl-meta-row"><div class="vl-info"><h2>${escapeHTML(data.title)}</h2><div class="vl-muted">${escapeHTML(data.subtitle||'Radio en direct')}</div><p class="vl-muted">${escapeHTML(data.station?.homepage||'Flux radio en direct')}</p></div></div><h3 class="vl-block-title">Radios de catégorie similaire</h3><div class="vl-playlist">${renderSimilarRadios(data.station)}</div>`;
+  $('#vlRadioToggle').onclick=()=>{if(!sheetState.howl)return;if(sheetState.howl.playing())sheetState.howl.pause();else sheetState.howl.play()};
+  $('#vlRadioVolume').oninput=e=>sheetState.howl?.volume(Number(e.target.value));
+  // Start after the sheet is visible; mobile browsers may require the first tap to be the play button.
+  if(sheetState.howl){const attempt=sheetState.howl.play();if(attempt===undefined)$('#vlRadioStatus').textContent='Appuyez sur Lecture si le flux ne démarre pas'}
+ }
+}
+function renderSimilarTv(ch){if(!ch)return '<div class="vl-empty">Aucune chaîne similaire disponible.</div>';const cat=categoryName(ch.group);const list=state.channels.filter(x=>x.url!==ch.url&&categoryName(x.group)===cat).slice(0,35);return list.length?list.map(x=>`<button class="vl-playlist-item" data-vltv="${encodeURIComponent(x.url)}">${channelLogo(x)}<span><b>${escapeHTML(x.name)}</b><small>${escapeHTML(x.group||cat)}</small></span></button>`).join(''):'<div class="vl-empty">Aucune autre chaîne dans cette catégorie.</div>'}
+function renderSimilarRadios(station){if(!station)return '';const tags=(station.tags||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);const list=radioStations.filter(x=>x.stationuuid!==station.stationuuid&&(x.country===station.country||tags.some(t=>(x.tags||'').toLowerCase().includes(t)))).slice(0,35);return list.length?list.map(x=>`<button class="vl-playlist-item" data-vlradio="${radioStations.indexOf(x)}">${x.favicon?`<img src="${escapeHTML(x.favicon)}" onerror="this.style.visibility='hidden'">`:'<img alt="♫">'}<span><b>${escapeHTML(x.name)}</b><small>${escapeHTML(x.tags||'Radio')} · ${escapeHTML(x.country||'')}</small></span></button>`).join(''):'<div class="vl-empty">Aucune radio similaire trouvée.</div>'}
+// Delegate similar-list actions without rebuilding the sheet.
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-open-film]')){e.preventDefault();e.target.click()}});
+document.addEventListener('click',e=>{const filmButton=e.target.closest('[data-film]');if(filmButton){const m=movies.find(x=>String(x.id)===filmButton.dataset.film);if(m)openFilmSheet({...m,media_type:m.media_type||filmButton.dataset.filmtype||'movie'});return;}const filmCard=e.target.closest('[data-open-film]');if(filmCard&&!e.target.closest('a')){const id=Number(filmCard.dataset.openFilm);const m=movies.find(x=>Number(x.id)===id);if(m)openFilmSheet({...m,media_type:m.media_type||filmCard.dataset.filmtype||'movie'});return;}const tv=e.target.closest('[data-vltv]');if(tv){const url=decodeURIComponent(tv.dataset.vltv);playChannel(url)}const radio=e.target.closest('[data-vlradio]');if(radio)playRadio(Number(radio.dataset.vlradio));const actor=e.target.closest('[data-vlactor]');if(actor)showActorProfile(Number(actor.dataset.vlactor));const related=e.target.closest('[data-vlfilm]');if(related){const id=Number(related.dataset.vlfilm);loadFilmById(id,related.dataset.vltype||'movie')}});
+async function tmdb(path){const key=getTmdbKey();if(!key)throw new Error('Clé TMDB manquante.');const url='https://api.themoviedb.org/3'+path+(path.includes('?')?'&':'?')+'api_key='+encodeURIComponent(key)+'&language=fr-FR';const r=await fetch(url);const d=await r.json();if(!r.ok)throw new Error(d.status_message||'Erreur TMDB '+r.status);return d}
+async function openFilmSheet(movie){sheetState.selectedMovie=movie;openSheetBase('film',movie.title||movie.name||'Film');$('#vlPlayerMount').innerHTML='<div class="vl-empty" style="height:100%;display:grid;place-items:center">Recherche de la bande-annonce YouTube…</div>';$('#vlSheetScroll').innerHTML='<div class="vl-empty"><span class="loader"></span><br>Chargement des détails, de la distribution et des recommandations…</div>';await loadFilmDetails(movie.id,movie.media_type||'movie')}
+async function loadFilmById(id,type='movie'){try{const movie=await tmdb('/'+type+'/'+id);movie.media_type=type;await openFilmSheet(movie)}catch(e){toast(e.message)}}
+async function loadFilmDetails(id,type='movie'){
+ try{
+  const [details,credits,videos,recs,similar]=await Promise.all([tmdb('/'+type+'/'+id),tmdb('/'+type+'/'+id+'/credits'),tmdb('/'+type+'/'+id+'/videos'),tmdb('/'+type+'/'+id+'/recommendations'),tmdb('/'+type+'/'+id+'/similar')]);
+  let extraRecs={results:[]},extraSimilar={results:[]};
+  if((recs.results||[]).length+(similar.results||[]).length<30){[extraRecs,extraSimilar]=await Promise.all([tmdb('/'+type+'/'+id+'/recommendations?page=2').catch(()=>({results:[]})),tmdb('/'+type+'/'+id+'/similar?page=2').catch(()=>({results:[]}))]);}
+  sheetState.filmDetails={details,credits,type};const trailer=(videos.results||[]).find(v=>v.site==='YouTube'&&(v.type==='Trailer'||v.type==='Teaser'))||(videos.results||[]).find(v=>v.site==='YouTube');
+  if(trailer?.key){
+   const ytUrl='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(trailer.key)+'?rel=0&modestbranding=1';
+   $('#vlPlayerMount').innerHTML='<video id="vlVideoPlayer" class="video-js vjs-big-play-centered" controls playsinline preload="none"></video>';
+   let videoReady=false;
+   if(window.videojs){try{sheetState.video=videojs('vlVideoPlayer',{controls:true,fluid:true,responsive:true,autoplay:false,techOrder:['youtube','html5'],sources:[{src:'https://www.youtube.com/watch?v='+trailer.key,type:'video/youtube'}],youtube:{ytControls:2,modestbranding:1,rel:0}});videoReady=true}catch(videoErr){console.warn('Video.js YouTube tech indisponible, bascule iframe',videoErr);try{if(sheetState.video){sheetState.video.dispose();sheetState.video=null}}catch(_){} }}
+   if(!videoReady)$('#vlPlayerMount').innerHTML=`<iframe title="Bande-annonce YouTube" style="width:100%;height:100%;border:0" src="${ytUrl}" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+  }
+  else $('#vlPlayerMount').innerHTML='<div class="vl-empty" style="height:100%;display:grid;place-items:center">Aucune bande-annonce YouTube disponible pour ce titre.</div>';
+  const poster=details.poster_path?FILM_IMAGE+details.poster_path:'';const vote=Math.max(0,Math.min(10,Number(details.vote_average||0)));const cast=(credits.cast||[]).slice(0,18);let related=[...(recs.results||[]),...(similar.results||[]),...(extraRecs.results||[]),...(extraSimilar.results||[])];const seen=new Set();related=related.filter(x=>!seen.has(x.id)&&x.id!==id&&seen.add(x.id)).slice(0,30);
+  $('#vlSheetScroll').innerHTML=`<div class="vl-meta-row">${poster?`<img class="vl-poster" src="${escapeHTML(poster)}">`:''}<div class="vl-info"><h2>${escapeHTML(details.title||details.name||'Sans titre')}</h2><div class="vl-muted">${escapeHTML((details.release_date||details.first_air_date||'').slice(0,4)||'Année inconnue')} · ${escapeHTML((details.genres||[]).map(g=>g.name).join(' · ')||'Genre non renseigné')}</div><div class="vl-vote"><div class="vl-vote-ring" style="--score:${vote*10}%"><b>${vote.toFixed(1)}</b></div><div><b style="font-size:11px">Note TMDB / 10</b><div class="vl-muted">${Number(details.vote_count||0).toLocaleString('fr-FR')} votes enregistrés</div></div></div></div></div><h3 class="vl-block-title">Synopsis</h3><p class="vl-synopsis">${escapeHTML(details.overview||'Aucun synopsis disponible dans TMDB.')}</p><h3 class="vl-block-title">Acteurs principaux</h3><div class="vl-cast">${cast.map(a=>`<button class="vl-person" data-vlactor="${a.id}"><img src="${a.profile_path?'https://image.tmdb.org/t/p/w185'+a.profile_path:''}" onerror="this.style.visibility='hidden'"><b>${escapeHTML(a.name)}</b><small>${escapeHTML(a.character||'Acteur')}</small></button>`).join('')||'<span class="vl-section-note">Distribution non disponible.</span>'}</div><h3 class="vl-block-title">30 films similaires</h3><div class="vl-related">${related.map(x=>`<button class="vl-related-card" data-vlfilm="${x.id}" data-vltype="${x.media_type||type}"><img src="${x.poster_path?'https://image.tmdb.org/t/p/w185'+x.poster_path:''}" onerror="this.style.visibility='hidden'"><b>${escapeHTML(x.title||x.name||'Titre')}</b><small>${escapeHTML((x.release_date||x.first_air_date||'').slice(0,4))}</small></button>`).join('')||'<span class="vl-section-note">Aucune recommandation disponible.</span>'}</div><div class="vl-section-note">Bande-annonce affichée depuis YouTube lorsque TMDB fournit une vidéo référencée. Données et images : TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</div>`;
+ }catch(e){console.error('VodLuxe film details',e);$('#vlSheetScroll').innerHTML=`<div class="vl-empty">Impossible de charger les détails du film : ${escapeHTML(e.message)}</div>`;}
+}
+async function showActorProfile(personId){
+ const target=$('#vlSheetScroll'),origin=sheetState.selectedMovie;target.innerHTML='<div class="vl-empty"><span class="loader"></span><br>Chargement du profil…</div>';
+ try{
+  const [person,movieCredits,tvCredits]=await Promise.all([tmdb('/person/'+personId),tmdb('/person/'+personId+'/movie_credits'),tmdb('/person/'+personId+'/tv_credits')]);
+  const works=[...(movieCredits.cast||[]).map(x=>({...x,media_type:'movie'})),...(tvCredits.cast||[]).map(x=>({...x,media_type:'tv'}))].sort((a,b)=>(b.popularity||0)-(a.popularity||0)).slice(0,30);
+  target.innerHTML=`<button class="vl-back" id="vlActorBack">← Retour au film</button><div class="vl-actor-profile">${person.profile_path?`<img src="https://image.tmdb.org/t/p/w185${person.profile_path}" alt="">`:''}<div><h3>${escapeHTML(person.name)}</h3><div class="vl-muted">Date de naissance : ${escapeHTML(person.birthday||'Non renseignée')}</div><div class="vl-muted">Lieu de naissance : ${escapeHTML(person.place_of_birth||'Non renseigné')}</div></div></div><h3 class="vl-block-title">Biographie</h3><p class="vl-synopsis">${escapeHTML(person.biography||'Aucune biographie disponible en français.')}</p><h3 class="vl-block-title">Films et participations</h3><div class="vl-related">${works.map(x=>`<button class="vl-related-card" data-vlfilm="${x.id}" data-vltype="${x.media_type}"><img src="${x.poster_path?'https://image.tmdb.org/t/p/w185'+x.poster_path:''}" onerror="this.style.visibility='hidden'" alt=""><b>${escapeHTML(x.title||x.name||'Titre')}</b><small>${escapeHTML(x.character||'Participation')}</small></button>`).join('')||'<span class="vl-section-note">Aucune participation disponible.</span>'}</div>`;
+  $('#vlActorBack').onclick=()=>{if(origin)loadFilmDetails(origin.id,origin.media_type||'movie')};
+ }catch(e){target.innerHTML=`<button class="vl-back" id="vlActorBack">← Retour au film</button><div class="vl-empty">Profil indisponible : ${escapeHTML(e.message)}</div>`;$('#vlActorBack').onclick=()=>origin&&loadFilmDetails(origin.id,origin.media_type||'movie')}
+}
+
+function setup(){
+  if(window.AOS)AOS.init({duration:650,once:true,offset:35});
+  $("#todayLabel").textContent=new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"2-digit",month:"long"}).format(new Date()).toUpperCase()+" • VODLUXE";
+  $("#settingsButton").addEventListener("click",()=>toggleSettings(true));$("#closeSettings").addEventListener("click",()=>toggleSettings(false));$("#settingsModal").addEventListener("click",e=>{if(e.target===$("#settingsModal"))toggleSettings(false)});
+  $("#geminiApiKey").value=localStorage.getItem("vodluxe-gemini-key")||"";
+  $("#geminiModel").value=localStorage.getItem("vodluxe-gemini-model")||GEMINI_MODEL;
+  $("#tmdbApiKey").value=localStorage.getItem("vodluxe-tmdb-key")||DEFAULT_TMDB_KEY;
+  $("#geminiApiKey").addEventListener("change",()=>localStorage.setItem("vodluxe-gemini-key",$("#geminiApiKey").value.trim()));
+  $("#savePlaylistButton").addEventListener("click",()=>{const url=$("#playlistUrl").value.trim();if(!url)return toast("Saisissez une URL M3U.");localStorage.setItem("vodluxe-gemini-key",$("#geminiApiKey").value.trim());localStorage.setItem("vodluxe-gemini-model",$("#geminiModel").value.trim()||GEMINI_MODEL);localStorage.setItem("vodluxe-tmdb-key",$("#tmdbApiKey").value.trim());toggleSettings(false);loadPlaylist(url);if(activeView==="films")loadMovies()});
+  $("#chooseFileButton").addEventListener("click",()=>$("#playlistFile").click());
+  $("#playlistFile").addEventListener("change",async e=>{const file=e.target.files[0];if(!file)return;const text=await file.text();const parsed=parseM3U(text);if(!parsed.length)return toast("Fichier M3U invalide.");state.channels=parsed;state.playlistUrl="Fichier local : "+file.name;state.visible=20;$("#sourceStatus").textContent=`Fichier importé : ${parsed.length} chaînes`;toggleSettings(false);renderCategories();renderChannels();renderUpNext();renderHomeTvRail();scanTvChannelsWithAI();loadHomeDiscovery();toast(`${parsed.length} chaînes importées`)});
+  $("#refreshButton").addEventListener("click",()=>loadPlaylist(state.playlistUrl));$("#searchInput").addEventListener("input",()=>{if(activeView!=="films"&&activeView!=="radio"){state.visible=20;renderChannels()}});
+  $$(".filter-chip").forEach(b=>b.addEventListener("click",()=>{$$(".filter-chip").forEach(x=>x.classList.remove("active"));b.classList.add("active");state.filter=b.dataset.filter;state.visible=20;renderChannels()}));
+  $("#sortButton").addEventListener("click",()=>{state.sort=state.sort==="az"?"za":"az";$("#sortButton").innerHTML=(state.sort==="az"?"A–Z":"Z–A")+" "+icon("i-chevron");renderChannels()});
+  $("#loadMoreButton").addEventListener("click",()=>{state.visible+=20;renderChannels()});
+  $("#favoriteCurrent").addEventListener("click",()=>state.current&&toggleFavorite(state.current.url));
+  $("#fullscreenButton").addEventListener("click",()=>{const el=$("#player");if(el.requestFullscreen)el.requestFullscreen();else toast("Plein écran non disponible sur ce navigateur.")});
+  $("#openGuide").addEventListener("click",()=>{if(state.current)analyzeChannelWithAI(state.current);else toast("Sélectionnez une chaîne pour générer son guide IA.")});
+  $("#analyzeGuideButton").addEventListener("click",()=>analyzeChannelWithAI(state.current));
+  $$('[data-view]').forEach(b=>b.addEventListener('click',()=>{$$('[data-view]').forEach(x=>x.classList.remove('active'));$$('[data-view="'+b.dataset.view+'"]').forEach(x=>x.classList.add('active'));const v=b.dataset.view;if(v==='films'||v==='radio'){setFeatureView(v);return}setFeatureView(v);if(v==='favorites'){$$('.filter-chip').forEach(x=>x.classList.toggle('active',x.dataset.filter==='favorites'));state.filter='favorites';renderChannels()}else if(v==='home'||v==='live'){$$('.filter-chip').forEach(x=>x.classList.toggle('active',x.dataset.filter==='all'));state.filter='all';renderChannels()}else if(v==='guide'){if(state.current)analyzeChannelWithAI(state.current);else toast('Sélectionnez une chaîne pour consulter son guide IA.')}}));
+  $('#featureRefresh').addEventListener('click',()=>activeView==='films'?loadMovies():loadFrenchRadios());
+  $('#searchInput').addEventListener('input',()=>{if(activeView==='films')searchMovies($('#searchInput').value);else if(activeView==='radio')renderFeatureCards();else{state.visible=20;renderChannels()}});
+  document.addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){e.preventDefault();$("#searchInput").focus()}if(e.key==="Escape")toggleSettings(false)});
+  loadPlaylist();
+}
+document.addEventListener("DOMContentLoaded",setup);
+
+  </script>
 </body>
 </html>
